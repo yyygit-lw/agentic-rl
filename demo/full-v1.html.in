@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VisualProbe · 全量基线</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6f1;color:#183d38;font:15px/1.55 system-ui,sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:24px 20px}header,nav,.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}header{border-bottom:1px solid #cfd9cf;padding-bottom:14px;margin-bottom:16px}
+h1,h2,h3,p{margin:4px 0}h1{font-size:24px}h2{font-size:18px}h3{font-size:19px;line-height:1.4}small,.note{color:#516b64;font-size:13px}
+section{background:#fff;border:1px solid #d9e1dc;border-radius:14px;padding:18px;margin:12px 0;overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{padding:9px;text-align:right;border-bottom:1px solid #e8ecea}th{font-size:13px;color:#576a63}th:first-child,td:first-child{text-align:left}td:first-child{font-weight:640}td:nth-child(4),.ok{color:#04714e;font-weight:650}.bad{color:#a24222}.bar{display:flex;height:20px;border-radius:5px;overflow:hidden;margin:12px 0}.key b{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}.key{margin-right:14px;white-space:nowrap}
+button,select,input{border:1px solid #bfcec4;background:white;border-radius:7px;font:inherit;color:inherit;padding:6px 9px;margin:2px 0;max-width:100%}button,select{cursor:pointer}button:hover{background:#edf3ef}button:disabled{opacity:.42}input{width:145px}
+#answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:14px 0 6px}
+article{padding:12px 10px;border-radius:9px;background:#f1f5f2;overflow-wrap:anywhere}article strong{display:block;font-size:16px}article small{display:block}nav{margin:10px 0 14px}#question{margin:12px 0}.note{margin:8px 0}footer{padding:5px}#truth{background:#def0e6;border-radius:5px;padding:4px 8px}
+</style><main>
+<header><h1>VisualProbe · 全量基线</h1><small>Qwen3-VL-4B-Instruct　/　384 px　/　最多一次放大</small></header>
+<section><h2>同题比较</h2><table><thead><tr><th>划分</th><th>题数</th><th>禁用工具</th><th>允许放大</th><th>净变化</th><th>调用率</th><th>四次至少一对</th></tr></thead><tbody id="totals"></tbody></table>
+<p class="note">前两项准确率均取单次贪心解码。最后一项需要知道标准答案，衡量四次随机尝试中能否找到答案。</p></section>
+<section><div class="line"><h2>训练集 · 四次自主采样</h2><select id="kind" aria-label="筛选题型"></select></div>
+<div id="bar" class="bar"></div><div id="keys"></div><p class="note" id="desc"></p>
+<nav><select id="filter" aria-label="筛选行为"></select><input type="search" id="search" placeholder="题号或英文关键词" aria-label="搜索训练题"><span id="cnt"></span><div><button id="prev">← 上题</button> <button id="next">下题 →</button></div></nav>
+<div id="example"><div class="line"><small id="meta"></small><b id="truth"></b></div><h3 id="question"></h3><div id="answers"></div><p class="note">放大框坐标以 0–1000 表示。指定裁剪只使用已有人工框，不计入四次采样。</p></div></section>
+<footer><small>本地非商业研究 · Mini-o3 VisualProbe × EviViT Human Search Traces。只展示训练题详情，验证和测试仅展示汇总。</small></footer>
+</main>
+<script>
+const data=/*DATA*/{}, $=id=>document.getElementById(id);
+const node=(tag,txt,cls="")=>{const e=document.createElement(tag);e.textContent=txt;e.className=cls;return e};
+const pct=(n,total)=>(n*100/total).toFixed(2)+"%";
+for(const [key,label] of [["train","训练"],["validation","验证"],["test","测试"]]){
+ const a=data.metrics[key].all,n=a.questions,row=node("tr","");
+ for(const v of [label,n,pct(a.preview,n),pct(a.greedy,n),(a.paired.gain_pp>0?"+":"")+a.paired.gain_pp.toFixed(2)+" pp",pct(a.greedy_call,n),pct(a.pass4,n)])row.append(node("td",v));
+ $("totals").append(row);
+}
+const categories={all:"全部题型",count:"计数",color:"颜色",digits:"数字",word:"英文短答"};
+const tests=[["全部",x=>true],["有对有错",x=>x.hits>0&&x.hits<4],["直答与放大均出现且有答对",x=>x.both],["全错但 B 奖励不同",x=>x.spread],["四次全错",x=>!x.hits],["四次全对",x=>x.hits===4],["贪心放大救回",x=>!x.preds[0].ok&&x.preds[1].ok&&x.preds[1].zoom]];
+for(const [key,label] of Object.entries(categories))$("kind").add(new Option(label,key));
+tests.forEach(([label],i)=>$("filter").add(new Option(label,i)));
+let shown=[],i=0;
+function show(){
+ const r=shown[i];$("cnt").textContent=(r?i+1:0)+" / "+shown.length;$("prev").disabled=!i;$("next").disabled=i+1>=shown.length;
+ $("example").hidden=!r;if(!r)return;
+ $("meta").textContent="题号 "+r.n+" · "+categories[r.cat]+" · "+r.id;$("truth").textContent="参考答案  "+r.answer;
+ $("question").textContent=r.question;$("answers").replaceChildren();
+ r.preds.forEach((p,j)=>{
+ const c=node("article",""),label=["禁用工具","自主贪心","采样 1","采样 2","采样 3","采样 4","指定裁剪"][j];
+ c.append(node("small",label),node("strong",(p.ok?"✓ ":"× ")+p.text,p.ok?"ok":"bad"),
+ node("small",p.box?"放大 "+p.box.join(", "):"未放大"));$("answers").append(c)
+ });
+}
+function update(){
+ const cat=$("kind").value,a=data.metrics.train[cat],query=$("search").value.trim().toLowerCase();
+ $("keys").replaceChildren();$("bar").replaceChildren();
+ for(const [k,name,c] of [["all_wrong","四次全错","#bb674b"],["mixed","有对有错","#057869"],["all_right","四次全对","#86b1a3"]]){
+ const b=node("span","");b.style.background=c;b.style.width=pct(a[k],a.questions);b.title=name+" "+a[k];$("bar").append(b);
+ const label=node("span",name+" "+a[k]+" 题 ("+pct(a[k],a.questions)+")","key"),icon=node("b","");icon.style.background=c;label.prepend(icon);$("keys").append(label)
+ }
+ $("desc").textContent="该题型共 "+a.questions+" 题。其中 "+a.has_both+" 题同时出现合规直答和放大后合规作答，"+a.both_and_success+" 题还有至少一次答对。";
+ shown=data.items.filter(x=>(cat==="all"||cat===x.cat)&&tests[+$("filter").value][1](x)&&(!query||String(x.n)===query||x.question.toLowerCase().includes(query)||x.id===query));
+ i=0;show();
+}
+$("prev").onclick=()=>{i--;show()};$("next").onclick=()=>{i++;show()};
+$("kind").onchange=$("filter").onchange=$("search").oninput=update;$("filter").value="2";update();
+</script></html>

@@ -1,0 +1,467 @@
+{"id":"cq_human_01014","source":"00006834003065","question":"Which country has longest bar?","answer":"Nigeria","group":"word","origin":"human","row":1014}
+{"id":"cq_human_01048","source":"03650941000776","question":"How many categories are there in the chart?","answer":"3","group":"count","origin":"human","row":1048}
+{"id":"cq_human_01617","source":"04784450006294","question":"How many times the Spain and Bulgaria dotted lines crossed each other?","answer":"1","group":"count","origin":"human","row":1617}
+{"id":"cq_human_01068","source":"04930672006502","question":"Which country represented by smallest bar?","answer":"Europe","group":"word","origin":"human","row":1068}
+{"id":"cq_human_01117","source":"08995001000204","question":"How many bars less than 0.03 value?","answer":"5","group":"count","origin":"human","row":1117}
+{"id":"cq_human_01973","source":"1082","question":"What's the median of all the bars in Donald Trump category?","answer":"18","group":"digits","origin":"human","row":1973}
+{"id":"cq_human_01657","source":"11366360004326","question":"In what year the 72 hours line have the highest value?","answer":"1995","group":"digits","origin":"human","row":1657}
+{"id":"cq_human_01990","source":"1181","question":"What's the smallest value of green bar?","answer":"9","group":"digits","origin":"human","row":1990}
+{"id":"cq_human_01669","source":"12442699004165","question":"What is the difference between the methane emission emitted by the fugitive emissions sector in the year 2004 and 2002?","answer":"0","group":"digits","origin":"human","row":1669}
+{"id":"cq_human_01154","source":"13902233002510","question":"Which Country has the smallest bar?","answer":"India","group":"word","origin":"human","row":1154}
+{"id":"cq_human_02078","source":"1493","question":"What is the liberal democrats value of Us adults who says they think journalists have had to change the way they report the news Somewhat due to corona virus outbreak?","answer":"46","group":"digits","origin":"human","row":2078}
+{"id":"cq_human_01676","source":"15522478003373","question":"what year has the highest point on the graph?","answer":"2000","group":"digits","origin":"human","row":1676}
+{"id":"cq_human_02090","source":"1649","question":"What's the Acceptable bar value in Total?","answer":"66","group":"digits","origin":"human","row":2090}
+{"id":"cq_human_01218","source":"18238548005367","question":"What is the color of bar that represents Bolivia?","answer":"Brown","group":"color","origin":"human","row":1218}
+{"id":"cq_human_00923","source":"19980","question":"What's the sum of boomers?","answer":"35","group":"digits","origin":"human","row":923}
+{"id":"cq_human_01718","source":"21751717000060","question":"Which place does Grey bar represent?","answer":"Iran","group":"word","origin":"human","row":1718}
+{"id":"cq_human_01268","source":"23940851006052","question":"What is the color of bar that represents China?","answer":"Brown","group":"color","origin":"human","row":1268}
+{"id":"cq_human_01273","source":"24497347006184","question":"What the sum value of Mauritius and Dominica?","answer":"83","group":"digits","origin":"human","row":1273}
+{"id":"cq_human_01734","source":"26143890007033","question":"What does the orange line represent?","answer":"Guinea","group":"word","origin":"human","row":1734}
+{"id":"cq_human_00469","source":"2782","question":"What is the median value among all pies?","answer":"27","group":"digits","origin":"human","row":469}
+{"id":"cq_human_01759","source":"31791070007135","question":"Which� year recorded the highest number of people displaced from natural disasters in Kenya?","answer":"2013","group":"digits","origin":"human","row":1759}
+{"id":"cq_human_02316","source":"3185","question":"What is the mode of the light green bars","answer":"38","group":"digits","origin":"human","row":2316}
+{"id":"cq_human_00643","source":"3715","question":"What is the difference of value in Not satisfied and Don't know?","answer":"20","group":"digits","origin":"human","row":643}
+{"id":"cq_human_01370","source":"38172658000065","question":"Which country has the longest bar.","answer":"France","group":"word","origin":"human","row":1370}
+{"id":"cq_human_02112","source":"382","question":"Find the missing data ?  65, _, 10, 5","answer":"19","group":"digits","origin":"human","row":2112}
+{"id":"cq_human_00062","source":"3966","question":"What is the difference between the blue and green data points in 2018?","answer":"9","group":"digits","origin":"human","row":62}
+{"id":"cq_human_01386","source":"39826106007477","question":"How many non-communicable disease are shown in the Bar graph?","answer":"12","group":"count","origin":"human","row":1386}
+{"id":"cq_human_02518","source":"4213","question":"What's the color of the leftmost bar?","answer":"Blue","group":"color","origin":"human","row":2518}
+{"id":"cq_human_02538","source":"4878","question":"What's the percentage of Americans that are very serious about the loss of jobs to China?","answer":"51","group":"digits","origin":"human","row":2538}
+{"id":"cq_human_01456","source":"50000906005770","question":"What is the color that represent Yemen?","answer":"Purple","group":"color","origin":"human","row":1456}
+{"id":"cq_human_02666","source":"6062","question":"What's the number of Indian students on F-1 visas enrolled to pursue an associate, bachelor's, master's, or doctorate (in thousands)?","answer":"66","group":"digits","origin":"human","row":2666}
+{"id":"cq_human_02676","source":"6102","question":"Find the category, the value is 10, 35, 49?","answer":"Hispanic","group":"word","origin":"human","row":2676}
+{"id":"cq_human_01496","source":"61762978006740","question":"How many bars are there in the chart?","answer":"3","group":"count","origin":"human","row":1496}
+{"id":"cq_human_01840","source":"67306275005927","question":"What country has the lowest future population projection?","answer":"Barbados","group":"word","origin":"human","row":1840}
+{"id":"cq_human_01518","source":"67626600001652","question":"How many age group is mention in the graph?","answer":"7","group":"count","origin":"human","row":1518}
+{"id":"cq_human_01865","source":"72240162017763","question":"In how many years, the per capita income is more than $8000?","answer":"3","group":"count","origin":"human","row":1865}
+{"id":"cq_human_01885","source":"75123496007329","question":"Which country shows an all-time low and almost straight line in its data?","answer":"Spain","group":"word","origin":"human","row":1885}
+{"id":"cq_human_01908","source":"78417914002343","question":"Which bar shows the highest� International migrant stock value in the graph?","answer":"World","group":"word","origin":"human","row":1908}
+{"id":"cq_human_01578","source":"82958760008919","question":"How many types of cancer are shown in the bar graph?","answer":"10","group":"count","origin":"human","row":1578}
+{"id":"cq_human_02154","source":"839","question":"What is the highest bat value ?","answer":"59","group":"digits","origin":"human","row":2154}
+{"id":"cq_human_01921","source":"84376745004992","question":"When does the gap between girls and boys become largest?","answer":"1910","group":"digits","origin":"human","row":1921}
+{"id":"cq_human_03331","source":"85656424003177","question":"What is the difference between  number of deaths from Biomass and Gas production?","answer":"287631","group":"digits","origin":"human","row":3331}
+{"id":"cq_human_03348","source":"87700282000599","question":"Which bar color represents women?","answer":"Blue","group":"color","origin":"human","row":3348}
+{"id":"cq_human_03365","source":"88691820004156","question":"What's the difference between two countries in sex ratio at birth?","answer":"2","group":"digits","origin":"human","row":3365}
+{"id":"cq_human_03378","source":"90486785022154","question":"What country have lower number of people food insecure?","answer":"Uruguay","group":"word","origin":"human","row":3378}
+{"id":"cq_human_02168","source":"94","question":"What's the color of bars whose values are decreasing from top to bottom?","answer":"Blue","group":"color","origin":"human","row":2168}
+{"id":"cq_human_00243","source":"9810","question":"In which year the difference between orange and green graph is maximum?","answer":"2002","group":"digits","origin":"human","row":243}
+{"id":"cq_human_03457","source":"OECD_EMPLOYEE_COMPENSATION_BY_ACTIVITY_CZE_ESP_MEX_NLD_POL_000082","question":"Which year recorded the highest Employee compensation activity in Mexico?","answer":"1977","group":"digits","origin":"human","row":3457}
+{"id":"cq_human_03468","source":"OECD_FDI_INCOME_RECEIPTS_BY_INDUSTRY_AUT_LVA_000018","question":"Which country does the blue line represent?","answer":"Latvia","group":"word","origin":"human","row":3468}
+{"id":"cq_human_03470","source":"OECD_FIXED_BROADBAND_SUBSCRIPTIONS_BEL_IRL_ITA_KOR_000026","question":"In which year the fixed broadband subscriptions were maximum in Korea?","answer":"2013","group":"digits","origin":"human","row":3470}
+{"id":"cq_human_03078","source":"OECD_HOUSEHOLD_SAVINGS_CHN_ESP_000004","question":"Which color bar represent about Spain?","answer":"Red","group":"color","origin":"human","row":3078}
+{"id":"cq_human_03497","source":"OECD_IMPORT_CONTENT_OF_EXPORTS_CHL_HRV_PER_VNM_ZAF_000020","question":"How many counties have exports more than 20 % over the given years?","answer":"3","group":"count","origin":"human","row":3497}
+{"id":"cq_human_03514","source":"OECD_MEDICAL_GRADUATES_FRA_PRT_USA_000071","question":"Which country is represented by red color line?","answer":"Portugal","group":"word","origin":"human","row":3514}
+{"id":"cq_human_03136","source":"OECD_POVERTY_GAP_AUT_BEL_CHE_CRI_IRL_000010","question":"What color is the largest bar?","answer":"blue","group":"color","origin":"human","row":3136}
+{"id":"cq_human_03156","source":"OECD_STARTING_A_BUSINESS_AUS_CRI_000004","question":"How many categories are there in the chart?","answer":"2","group":"count","origin":"human","row":3156}
+{"id":"cq_human_03554","source":"OECD_TAX_ON_CORPORATE_PROFITS_KOR_NLD_000068","question":"Which country is represented by blue color line?","answer":"Korea","group":"word","origin":"human","row":3554}
+{"id":"cq_human_03186","source":"OECD_WASTEWATER_TREATMENT_BEL_FRA_000003","question":"What is the name of Right most bar?","answer":"France","group":"word","origin":"human","row":3186}
+{"id":"cq_human_03188","source":"OECD_WATER_WITHDRAWALS_BEL_KOR_LVA_NOR_ZAF_000023","question":"How many bars are there in the graph?","answer":"3","group":"count","origin":"human","row":3188}
+{"id":"cq_human_03571","source":"OECD_YOUNG_POPULATION_ARG_ESP_EST_SVK_ZAF_000072","question":"When does the average value of all the countries become smallest?","answer":"2006","group":"digits","origin":"human","row":3571}
+{"id":"cq_human_07139","source":"multi_col_100083","question":"Wha is the difference in annual minimum and maximum salary for 2-6 year of experience in service ?","answer":"20000","group":"digits","origin":"human","row":7139}
+{"id":"cq_human_07142","source":"multi_col_100094","question":"How many households had 1 fireplace in the US in the year 2017?","answer":"320","group":"count","origin":"human","row":7142}
+{"id":"cq_augmented_01810","source":"multi_col_100168","question":"What was the demand for coal in Germany's energy mix in 2020?","answer":"16","group":"digits","origin":"augmented","row":1810}
+{"id":"cq_human_07179","source":"multi_col_100224","question":"What is the product of shortest gray bar and longest blue bar?","answer":"135","group":"digits","origin":"human","row":7179}
+{"id":"cq_augmented_10923","source":"multi_col_100287","question":"What year is the global vascular closure devices market forecast for?","answer":"2020","group":"digits","origin":"augmented","row":10923}
+{"id":"cq_augmented_06392","source":"multi_col_100298","question":"What was the wholesale e-commerce sales value of drugs and druggists' sundries from 2006 to 2019?","answer":"615891","group":"digits","origin":"augmented","row":6392}
+{"id":"cq_human_05485","source":"multi_col_100354","question":"What is the sum of Great digital presence and Physical presence in France?","answer":"126","group":"digits","origin":"human","row":5485}
+{"id":"cq_augmented_05683","source":"multi_col_100374","question":"Which American brand saw the biggest increase in fleet van sales?","answer":"Ford","group":"word","origin":"augmented","row":5683}
+{"id":"cq_human_05497","source":"multi_col_100387","question":"Find which line moved higher than other ? male or female","answer":"female","group":"word","origin":"human","row":5497}
+{"id":"cq_human_05498","source":"multi_col_100395","question":"What's the percentage value of respondents who think immigration should be kept at its present level in 2010?","answer":"34","group":"digits","origin":"human","row":5498}
+{"id":"cq_human_05522","source":"multi_col_100423","question":"What does the grey segments represent on this graph?","answer":"Retail","group":"word","origin":"human","row":5522}
+{"id":"cq_augmented_16858","source":"multi_col_100530","question":"What was the leading men's magazine in the UK from April 2019 to March 2020?","answer":"GQ","group":"word","origin":"augmented","row":16858}
+{"id":"cq_augmented_15502","source":"multi_col_100552","question":"How many dollars were the estimated annual lease payments for wind power projects in Texas in 2016?","answer":"60","group":"count","origin":"augmented","row":15502}
+{"id":"cq_augmented_15072","source":"multi_col_100589","question":"How many full-time employees did Emmis Communications have in 2019?","answer":"210","group":"count","origin":"augmented","row":15072}
+{"id":"cq_human_05591","source":"multi_col_100767","question":"What is the total percentage of those who answered 'somewhat less likely' or 'much less likely'?","answer":"76","group":"digits","origin":"human","row":5591}
+{"id":"cq_augmented_05829","source":"multi_col_100791","question":"How many boys and three girls were admitted to hospital as injured cyclists in Scotland in 2019/20?","answer":"41","group":"count","origin":"augmented","row":5829}
+{"id":"cq_human_05611","source":"multi_col_100806","question":"Look at 2014 data, Add the first three data from the top and minus the last data ? top to bottom what is the result?","answer":"34","group":"digits","origin":"human","row":5611}
+{"id":"cq_augmented_16664","source":"multi_col_100817","question":"What was the average cost of overnight accommodation in Houston in July 2017?","answer":"112","group":"digits","origin":"augmented","row":16664}
+{"id":"cq_human_05614","source":"multi_col_100828","question":"What is blue bar data referred to ?","answer":"Canada","group":"word","origin":"human","row":5614}
+{"id":"cq_human_05631","source":"multi_col_100882","question":"What is the total number of program excluding the national average?","answer":"5941","group":"digits","origin":"human","row":5631}
+{"id":"cq_augmented_14190","source":"multi_col_100943","question":"Since what year has the number of live births in the Netherlands been decreasing?","answer":"2008","group":"digits","origin":"augmented","row":14190}
+{"id":"cq_augmented_01344","source":"multi_col_100961","question":"Since what year has the number of women always outnumbered men?","answer":"1864","group":"digits","origin":"augmented","row":1344}
+{"id":"cq_human_05666","source":"multi_col_100971","question":"What is the percentage value of smallest bar?","answer":"19","group":"digits","origin":"human","row":5666}
+{"id":"cq_augmented_20710","source":"multi_col_101084","question":"How many long-term care residents died from COVID-19 in the U.S. as of May 25, 2020?","answer":"91","group":"count","origin":"augmented","row":20710}
+{"id":"cq_human_05733","source":"multi_col_101172","question":"What is the total of Marketing and distribution?","answer":"20532","group":"digits","origin":"human","row":5733}
+{"id":"cq_human_05734","source":"multi_col_101183","question":"Sum the leftmost blue bar and the rightmost navy blue bar","answer":"69","group":"digits","origin":"human","row":5734}
+{"id":"cq_augmented_19949","source":"multi_col_101213","question":"Which state had the highest number of camping sites in Germany in 2020?","answer":"Bavaria","group":"word","origin":"augmented","row":19949}
+{"id":"cq_augmented_08593","source":"multi_col_1040","question":"What segment of Pfizer's business did the Consumer Healthcare business merge with GSK in 2019?","answer":"Biopharma","group":"word","origin":"augmented","row":8593}
+{"id":"cq_augmented_04101","source":"multi_col_1042","question":"Which country had the largest increase in the rate of organ donation between 2018 and 2019?","answer":"Finland","group":"word","origin":"augmented","row":4101}
+{"id":"cq_augmented_00133","source":"multi_col_1089","question":"How many of Qdoba's restaurants were franchised?","answer":"341","group":"count","origin":"augmented","row":133}
+{"id":"cq_human_05786","source":"multi_col_1098","question":"Which country is represented by yellow colour  in the chart ?","answer":"Spain","group":"word","origin":"human","row":5786}
+{"id":"cq_augmented_16531","source":"multi_col_120","question":"Which country had the highest price tags on new passenger cars sold in 2019?","answer":"Norway","group":"word","origin":"augmented","row":16531}
+{"id":"cq_augmented_10683","source":"multi_col_1338","question":"What was the casino GGR in France in 2017?","answer":"2314","group":"digits","origin":"augmented","row":10683}
+{"id":"cq_augmented_11599","source":"multi_col_137","question":"How much do men in their 50s earn a year?","answer":"36983","group":"digits","origin":"augmented","row":11599}
+{"id":"cq_augmented_14026","source":"multi_col_1418","question":"What was Borussia Dortmund's team value in 2019?","answer":"896","group":"digits","origin":"augmented","row":14026}
+{"id":"cq_human_05964","source":"multi_col_1490","question":"What is the net revenue of consoles in 2020?","answer":"2784","group":"digits","origin":"human","row":5964}
+{"id":"cq_augmented_10759","source":"multi_col_1495","question":"How many domestic insurance companies were there in Germany in 2019?","answer":"530","group":"count","origin":"augmented","row":10759}
+{"id":"cq_augmented_20003","source":"multi_col_20053","question":"How many eggs were imported in 2019?","answer":"15","group":"count","origin":"augmented","row":20003}
+{"id":"cq_augmented_14372","source":"multi_col_20081","question":"Which country had the highest value of pharmaceutical exports in 2019?","answer":"Mexico","group":"word","origin":"augmented","row":14372}
+{"id":"cq_human_06003","source":"multi_col_20093","question":"Which year has the minimum difference between light blue bar and dark blue bar?","answer":"White","group":"word","origin":"human","row":6003}
+{"id":"cq_human_05376","source":"multi_col_201","question":"In which year the highest revenue was generated by selling  PC and console games ?","answer":"2022","group":"digits","origin":"human","row":5376}
+{"id":"cq_augmented_16076","source":"multi_col_20107","question":"When did older voters push black voter turnout below the average?","answer":"1984","group":"digits","origin":"augmented","row":16076}
+{"id":"cq_augmented_16549","source":"multi_col_20118","question":"What was ViacomCBS box office sales in 2020?","answer":"180","group":"digits","origin":"augmented","row":16549}
+{"id":"cq_augmented_17294","source":"multi_col_20158","question":"Where did nearly 27 percent of Mexican FDI originate from?","answer":"Spain","group":"word","origin":"augmented","row":17294}
+{"id":"cq_augmented_10886","source":"multi_col_20208","question":"Who emerged as the main exporter of anthracite coal in 2017?","answer":"Russia","group":"word","origin":"augmented","row":10886}
+{"id":"cq_augmented_00122","source":"multi_col_20250","question":"How many aircraft did Boeing deliver in 2020?","answer":"157","group":"count","origin":"augmented","row":122}
+{"id":"cq_augmented_08586","source":"multi_col_20254","question":"What percentage of respondents over the age of 65 believed that national defense and security issues were cause for concern?","answer":"50","group":"digits","origin":"augmented","row":8586}
+{"id":"cq_human_06074","source":"multi_col_20338","question":"What is the total number of Hudson's Bay Company stores in 2019?","answer":"89","group":"digits","origin":"human","row":6074}
+{"id":"cq_augmented_01158","source":"multi_col_20344","question":"What was Internazionale Milano's broadcasting revenue in 2019/2020?","answer":"136","group":"digits","origin":"augmented","row":1158}
+{"id":"cq_human_06079","source":"multi_col_20349","question":"How many more people thought there was no real change for All Leagues than Football League One?","answer":"16","group":"count","origin":"human","row":6079}
+{"id":"cq_human_06089","source":"multi_col_20383","question":"What is the difference between highest value of durum wheat and lowest value of soft wheat over the years ?","answer":"2295625","group":"digits","origin":"human","row":6089}
+{"id":"cq_human_06095","source":"multi_col_20392","question":"What is the difference between the maximum value of red bar and minimum value of blue bar?","answer":"27","group":"digits","origin":"human","row":6095}
+{"id":"cq_human_06112","source":"multi_col_20440","question":"What is the percentage of obese children(6-11 years) in 2003-2006 periods?","answer":"17","group":"digits","origin":"human","row":6112}
+{"id":"cq_human_06118","source":"multi_col_20447","question":"What year were did the LEGO Group make the most net sales in the Americas?","answer":"2020","group":"digits","origin":"human","row":6118}
+{"id":"cq_human_06122","source":"multi_col_20451","question":"Were more people confident that the political climate was more angry in 2011 or 2014?","answer":"2014","group":"digits","origin":"human","row":6122}
+{"id":"cq_augmented_08000","source":"multi_col_20497","question":"How many U.S. dollars did full game sales generate in net bookings during the fourth quarter of the fiscal year 2021?","answer":"187","group":"count","origin":"augmented","row":8000}
+{"id":"cq_human_06164","source":"multi_col_20537","question":"In how many years the number of companies are equal in domestic and total market?","answer":"8","group":"count","origin":"human","row":6164}
+{"id":"cq_augmented_05099","source":"multi_col_20646","question":"How much revenue did the LVMH Group generate in the United States in 2020?","answer":"10647","group":"digits","origin":"augmented","row":5099}
+{"id":"cq_human_06202","source":"multi_col_20652","question":"Which department has a revenue distribution greater than 50% in both years?","answer":"Oncology","group":"word","origin":"human","row":6202}
+{"id":"cq_augmented_16307","source":"multi_col_20660","question":"In what year did Italy's life expectancy at birth rise?","answer":"2002","group":"digits","origin":"augmented","row":16307}
+{"id":"cq_augmented_06148","source":"multi_col_20716","question":"What was the average daily rate of hotels in Indianapolis in dollars in the first quarter of 2017?","answer":"138","group":"digits","origin":"augmented","row":6148}
+{"id":"cq_human_06220","source":"multi_col_20722","question":"Which industry does color grey indicate?","answer":"Services","group":"word","origin":"human","row":6220}
+{"id":"cq_augmented_05537","source":"multi_col_20777","question":"What was the average approval of homosexual marriage by all age groups?","answer":"69","group":"digits","origin":"augmented","row":5537}
+{"id":"cq_augmented_19848","source":"multi_col_20788","question":"How many people in Sub-Saharan Africa will not have access to electricity by 2030?","answer":"602","group":"count","origin":"augmented","row":19848}
+{"id":"cq_augmented_11585","source":"multi_col_20793","question":"What was the most widely trusted political news source among Democrats?","answer":"CNN","group":"word","origin":"augmented","row":11585}
+{"id":"cq_augmented_09317","source":"multi_col_20915","question":"How many companies were present on the Finnish domestic insurance market at the end of 2019?","answer":"47","group":"count","origin":"augmented","row":9317}
+{"id":"cq_augmented_00017","source":"multi_col_20917","question":"In what year was the U.S. dollar value used to determine the median household income for low-paid workers in the lowest quintile?","answer":"2019","group":"digits","origin":"augmented","row":17}
+{"id":"cq_augmented_00506","source":"multi_col_20975","question":"How much money is estimated to be needed for water or wastewater infrastructure between 2010 and 2020?","answer":"126","group":"digits","origin":"augmented","row":506}
+{"id":"cq_augmented_13653","source":"multi_col_21020","question":"In what year did the projection of energy consumption worldwide begin?","answer":"2018","group":"digits","origin":"augmented","row":13653}
+{"id":"cq_augmented_14215","source":"multi_col_21073","question":"How many imported cases of COVID-19 were there on March 23, 2020?","answer":"48","group":"count","origin":"augmented","row":14215}
+{"id":"cq_augmented_10337","source":"multi_col_306","question":"Which country had the lowest production costs per barrel of oil in 2015?","answer":"Kuwait","group":"word","origin":"augmented","row":10337}
+{"id":"cq_human_07356","source":"multi_col_32","question":"At which year the blue line peaked?","answer":"2019","group":"digits","origin":"human","row":7356}
+{"id":"cq_augmented_01023","source":"multi_col_341","question":"What was the second highest grossing region for Nintendo?","answer":"Europe","group":"word","origin":"augmented","row":1023}
+{"id":"cq_augmented_12325","source":"multi_col_344","question":"How many Republican governors were there in 2019?","answer":"27","group":"count","origin":"augmented","row":12325}
+{"id":"cq_human_05439","source":"multi_col_392","question":"In which year is there the greatest difference between the 65 and above and the 0-14 age group?","answer":"2009","group":"digits","origin":"human","row":5439}
+{"id":"cq_human_05440","source":"multi_col_393","question":"Which sector has been consistenly growing smaller year by year?","answer":"Industry","group":"word","origin":"human","row":5440}
+{"id":"cq_human_06361","source":"multi_col_40038","question":"What is the sum of highest value and lowest value of dark blue bar?","answer":"92","group":"digits","origin":"human","row":6361}
+{"id":"cq_augmented_19938","source":"multi_col_40052","question":"How much money did Obama raise in August 2012?","answer":"124","group":"digits","origin":"augmented","row":19938}
+{"id":"cq_augmented_02502","source":"multi_col_40059","question":"Who was the leader in downloading and uploading data in Poland in 2020?","answer":"Orange","group":"word","origin":"augmented","row":2502}
+{"id":"cq_augmented_03691","source":"multi_col_40099","question":"Which country has the highest gross domestic product decline of all Central and Eastern European countries?","answer":"Croatia","group":"word","origin":"augmented","row":3691}
+{"id":"cq_human_06388","source":"multi_col_40138","question":"How many men between the age group of 65-74 years died of stroke?","answer":"890","group":"count","origin":"human","row":6388}
+{"id":"cq_human_06398","source":"multi_col_40177","question":"What is the value of the highest dark blue bar?","answer":"74","group":"digits","origin":"human","row":6398}
+{"id":"cq_human_06403","source":"multi_col_40193","question":"What is the difference between the highest and the lowest bar value of Netflix?","answer":"43000","group":"digits","origin":"human","row":6403}
+{"id":"cq_augmented_00944","source":"multi_col_40213","question":"How much revenue did GlaxoSmithKline generate in 2020?","answer":"24038","group":"digits","origin":"augmented","row":944}
+{"id":"cq_augmented_10360","source":"multi_col_40217","question":"Since what year has support for renewable energy remained relatively unchanged in the UK?","answer":"2012","group":"digits","origin":"augmented","row":10360}
+{"id":"cq_human_06427","source":"multi_col_40301","question":"What is the difference between the kit in 2014/15 and 2015/16?","answer":"122","group":"digits","origin":"human","row":6427}
+{"id":"cq_augmented_18310","source":"multi_col_40302","question":"How many three star restaurants were in Germany in 2021?","answer":"10","group":"count","origin":"augmented","row":18310}
+{"id":"cq_augmented_14502","source":"multi_col_40318","question":"What percentage of retailers reported low demand and sales during the COVID-19 pandemic?","answer":"83","group":"digits","origin":"augmented","row":14502}
+{"id":"cq_augmented_18051","source":"multi_col_40345","question":"In what year did the average percentage of the U.S. civilian population participate in sports and leisure activities?","answer":"2010","group":"digits","origin":"augmented","row":18051}
+{"id":"cq_augmented_09130","source":"multi_col_40476","question":"What percentage of U.S. adults said they would prefer to watch foreign language films dubbed into English?","answer":"59","group":"digits","origin":"augmented","row":9130}
+{"id":"cq_human_06463","source":"multi_col_40511","question":"What is the sum of highest value and lowest value of light blue bar?","answer":"50","group":"digits","origin":"human","row":6463}
+{"id":"cq_augmented_03718","source":"multi_col_40600","question":"In what year did Christie's and Sotheby's auction sales begin?","answer":"2000","group":"digits","origin":"augmented","row":3718}
+{"id":"cq_augmented_12659","source":"multi_col_40744","question":"What year is the age adjusted diabetes prevalence forecast for?","answer":"2045","group":"digits","origin":"augmented","row":12659}
+{"id":"cq_human_06564","source":"multi_col_40838","question":"What is the total percentage of people \" i don`t know\"?","answer":"10","group":"digits","origin":"human","row":6564}
+{"id":"cq_human_06569","source":"multi_col_40864","question":"How many people are using mobile payment methods?","answer":"43","group":"count","origin":"human","row":6569}
+{"id":"cq_augmented_10825","source":"multi_col_40880","question":"What was civil legal aid budget in 2015/16?","answer":"651","group":"digits","origin":"augmented","row":10825}
+{"id":"cq_human_06573","source":"multi_col_40894","question":"What value we get if we add highest and lowest value in the chart?","answer":"2142","group":"digits","origin":"human","row":6573}
+{"id":"cq_augmented_10916","source":"multi_col_40902","question":"How many transactions were registered in the digital segment?","answer":"24","group":"count","origin":"augmented","row":10916}
+{"id":"cq_human_06626","source":"multi_col_41006","question":"What is the highest percentage in blue chart?","answer":"10","group":"digits","origin":"human","row":6626}
+{"id":"cq_human_05450","source":"multi_col_434","question":"In which year the highest blue bar appeared ?","answer":"2008","group":"digits","origin":"human","row":5450}
+{"id":"cq_augmented_00075","source":"multi_col_53","question":"How many people were killed by police in June 2021?","answer":"62","group":"count","origin":"augmented","row":75}
+{"id":"cq_augmented_07307","source":"multi_col_569","question":"How much was the R&D expenditure of PhRMA member companies in 2019?","answer":"83","group":"digits","origin":"augmented","row":7307}
+{"id":"cq_augmented_11756","source":"multi_col_584","question":"What brand sold the most cars in Italy in 2020?","answer":"Fiat","group":"word","origin":"augmented","row":11756}
+{"id":"cq_human_06670","source":"multi_col_60101","question":"What does the color red indicate?","answer":"Boomers","group":"word","origin":"human","row":6670}
+{"id":"cq_human_06685","source":"multi_col_60127","question":"What is the sum total of percentage in New England and Middle Atlantic region in the share of passengers in the year 2014","answer":"14","group":"digits","origin":"human","row":6685}
+{"id":"cq_augmented_04307","source":"multi_col_60134","question":"How much money did Michael Jordan earn from his Jordan brand in 2019?","answer":"130","group":"digits","origin":"augmented","row":4307}
+{"id":"cq_augmented_05337","source":"multi_col_60140","question":"When did furniture consumption in the European Union end?","answer":"2012","group":"digits","origin":"augmented","row":5337}
+{"id":"cq_human_06705","source":"multi_col_60161","question":"Find the sum of the value between 50 to 60 in the chart?","answer":"114","group":"digits","origin":"human","row":6705}
+{"id":"cq_augmented_16593","source":"multi_col_60277","question":"What was the monthly income from international tourism in August 2019?","answer":"9407","group":"digits","origin":"augmented","row":16593}
+{"id":"cq_human_06743","source":"multi_col_60315","question":"What is the sum of highest value and lowest value of blue bar?","answer":"17","group":"digits","origin":"human","row":6743}
+{"id":"cq_augmented_10538","source":"multi_col_60440","question":"How many Britons had not used the internet in the past three months?","answer":"5","group":"count","origin":"augmented","row":10538}
+{"id":"cq_augmented_17381","source":"multi_col_60449","question":"What was the number of stay-at-home mothers in 1970?","answer":"11624289","group":"digits","origin":"augmented","row":17381}
+{"id":"cq_augmented_19989","source":"multi_col_60483","question":"What was the sales per average Victoria's Secret store in the United States in 2020?","answer":"2789","group":"digits","origin":"augmented","row":19989}
+{"id":"cq_human_06778","source":"multi_col_60491","question":"What is the highest percentage value in blue bar?","answer":"54","group":"digits","origin":"human","row":6778}
+{"id":"cq_human_06785","source":"multi_col_60500","question":"What is the average of 2 bars in Rather support?","answer":"27","group":"digits","origin":"human","row":6785}
+{"id":"cq_human_06812","source":"multi_col_60564","question":"When did the blue line reach the lowest point?","answer":"2003","group":"digits","origin":"human","row":6812}
+{"id":"cq_augmented_11716","source":"multi_col_60593","question":"How many civilians were killed by U.S. air strikes in Pakistan as of June 2?","answer":"0","group":"count","origin":"augmented","row":11716}
+{"id":"cq_augmented_05958","source":"multi_col_60637","question":"How many company-owned restaurants did Bonefish Grill have in the US in 2020?","answer":"180","group":"count","origin":"augmented","row":5958}
+{"id":"cq_augmented_06052","source":"multi_col_60714","question":"What was the gross carrying amount of Alphabet's intangible patents and technology assets?","answer":"4639","group":"digits","origin":"augmented","row":6052}
+{"id":"cq_augmented_12756","source":"multi_col_60727","question":"Who consumes more oil per day than any other country?","answer":"China","group":"word","origin":"augmented","row":12756}
+{"id":"cq_human_06895","source":"multi_col_60763","question":"What is the difference between highest and lowest share of respondents for Boris Johnsone?","answer":"5","group":"digits","origin":"human","row":6895}
+{"id":"cq_augmented_18982","source":"multi_col_60768","question":"In what year was the highest temperature recorded in the UK?","answer":"2016","group":"digits","origin":"augmented","row":18982}
+{"id":"cq_human_06902","source":"multi_col_60778","question":"When did the production of light RE reach the peak?","answer":"2012","group":"digits","origin":"human","row":6902}
+{"id":"cq_augmented_03507","source":"multi_col_60873","question":"What percentage of respondents viewed the South East of England as the most attractive region for FDI in 2016?","answer":"12","group":"digits","origin":"augmented","row":3507}
+{"id":"cq_human_06985","source":"multi_col_60925","question":"Which country increased their revenue from 2005 to 2011?","answer":"China","group":"word","origin":"human","row":6985}
+{"id":"cq_augmented_01246","source":"multi_col_60970","question":"What year did the penetration rate of side airbags begin to increase in the US?","answer":"2004","group":"digits","origin":"augmented","row":1246}
+{"id":"cq_human_05460","source":"multi_col_614","question":"Who said  \"No\" as 40% of the respondents ?","answer":"Female","group":"word","origin":"human","row":5460}
+{"id":"cq_human_05466","source":"multi_col_691","question":"What is the highest value of blue bar ?","answer":"776","group":"digits","origin":"human","row":5466}
+{"id":"cq_augmented_11437","source":"multi_col_70","question":"What was the population of Iceland in January 2021?","answer":"189043","group":"digits","origin":"augmented","row":11437}
+{"id":"cq_augmented_20851","source":"multi_col_723","question":"In what year did Polo Ralph Lauren operate 500 distribution channels?","answer":"2021","group":"digits","origin":"augmented","row":20851}
+{"id":"cq_human_05475","source":"multi_col_757","question":"What is the percentage difference between football league 2?","answer":"42","group":"digits","origin":"human","row":5475}
+{"id":"cq_augmented_15689","source":"multi_col_768","question":"What was the top African country for pharmaceutical imports in 2014?","answer":"Algeria","group":"word","origin":"augmented","row":15689}
+{"id":"cq_augmented_12546","source":"multi_col_772","question":"How many cases of COVID-19 were there in Japan as of May 7, 2020?","answer":"89","group":"count","origin":"augmented","row":12546}
+{"id":"cq_human_07031","source":"multi_col_80065","question":"The average of Video game accessories minus the median of collectibles yields what?","answer":"25","group":"digits","origin":"human","row":7031}
+{"id":"cq_human_07042","source":"multi_col_80076","question":"Which year has the least number of followers?","answer":"2012","group":"digits","origin":"human","row":7042}
+{"id":"cq_human_07045","source":"multi_col_80079","question":"Which supply channel has the same value for 2012 and 2013?","answer":"Other","group":"word","origin":"human","row":7045}
+{"id":"cq_augmented_04941","source":"multi_col_80173","question":"How many requests were made for BBC iPlayer in January 2016?","answer":"250","group":"count","origin":"augmented","row":4941}
+{"id":"cq_human_07097","source":"multi_col_80222","question":"How many percentage decreased in \"No, but plan to create one\" data between Sep 2014 and Sep 2015?","answer":"7","group":"count","origin":"human","row":7097}
+{"id":"cq_augmented_09285","source":"multi_col_80292","question":"Which country had the largest production capacity of newsprint in 2019 and 2020?","answer":"Japan","group":"word","origin":"augmented","row":9285}
+{"id":"cq_augmented_10927","source":"multi_col_80305","question":"What percentage of Ambien and Lunesta users experienced dizziness in 2012?","answer":"5","group":"digits","origin":"augmented","row":10927}
+{"id":"cq_human_07245","source":"multi_col_80364","question":"What is the percentage value of men who report having at least 1 symptom?","answer":"18","group":"digits","origin":"human","row":7245}
+{"id":"cq_augmented_05894","source":"multi_col_80395","question":"How many SMS and 400 million WhatsApp messages were sent in Germany in 2014?","answer":"63","group":"count","origin":"augmented","row":5894}
+{"id":"cq_augmented_18537","source":"multi_col_80463","question":"What percentage of consumers said they had an extremely positive impression of Merrel's quality?","answer":"88","group":"digits","origin":"augmented","row":18537}
+{"id":"cq_human_07266","source":"multi_col_80536","question":"Which year has the highest use of phones?","answer":"2019","group":"digits","origin":"human","row":7266}
+{"id":"cq_augmented_09356","source":"multi_col_80828","question":"What was the number of twin births in Russia in 1960?","answer":"32126","group":"digits","origin":"augmented","row":9356}
+{"id":"cq_augmented_20388","source":"multi_col_80835","question":"What percentage of russians said they should rely on a democratic form of government in 1991?","answer":"32","group":"digits","origin":"augmented","row":20388}
+{"id":"cq_augmented_19003","source":"multi_col_80901","question":"In what year was a survey conducted in South Korea?","answer":"2020","group":"digits","origin":"augmented","row":19003}
+{"id":"cq_human_07313","source":"multi_col_80968","question":"For how many years is the black line above 50%?","answer":"2","group":"count","origin":"human","row":7313}
+{"id":"cq_augmented_13762","source":"multi_col_80986","question":"How much did video gaming hardware sales increase in the US in April of 2020?","answer":"163","group":"digits","origin":"augmented","row":13762}
+{"id":"cq_augmented_12417","source":"multi_col_863","question":"What was the gaming penetration rate in 2019?","answer":"39","group":"digits","origin":"augmented","row":12417}
+{"id":"cq_augmented_03905","source":"multi_col_876","question":"How many injuries were reported due to lightning in the United States in 2019?","answer":"100","group":"count","origin":"augmented","row":3905}
+{"id":"cq_augmented_10626","source":"multi_col_914","question":"How many 5G connections are expected to be made in North America by 2022?","answer":"439","group":"count","origin":"augmented","row":10626}
+{"id":"cq_augmented_12494","source":"multi_col_967","question":"What was the average export price of one metric ton of California Medium Grain rice in 2019?","answer":"850","group":"digits","origin":"augmented","row":12494}
+{"id":"cq_augmented_16927","source":"multi_col_990","question":"What was AstraZeneca's U.S. revenue in 2020?","answer":"8638","group":"digits","origin":"augmented","row":16927}
+{"id":"cq_augmented_11219","source":"multi_col_994","question":"What was the total consumer expenditure in Tesco's stores for the 12-week period ending March 26th, 2017?","answer":"7145","group":"digits","origin":"augmented","row":11219}
+{"id":"cq_augmented_18543","source":"two_col_100419","question":"Which country was the third largest importer of Russian wine in 2020?","answer":"Belarus","group":"word","origin":"augmented","row":18543}
+{"id":"cq_human_04183","source":"two_col_100462","question":"What is the difference between the highest and the median value?","answer":"48","group":"digits","origin":"human","row":4183}
+{"id":"cq_augmented_19056","source":"two_col_100475","question":"What was the number of patent applications in Europe in 2019?","answer":"174317","group":"digits","origin":"augmented","row":19056}
+{"id":"cq_augmented_18661","source":"two_col_100610","question":"What was the turnover of ELON Group Holding AB?","answer":"3423","group":"digits","origin":"augmented","row":18661}
+{"id":"cq_augmented_17682","source":"two_col_100802","question":"What year did the national debt of Norway end?","answer":"2020","group":"digits","origin":"augmented","row":17682}
+{"id":"cq_augmented_16195","source":"two_col_100829","question":"How much was Telenor ASA's net profit?","answer":"23621","group":"digits","origin":"augmented","row":16195}
+{"id":"cq_human_04226","source":"two_col_100839","question":"Does the graph increase or decrease?","answer":"increasing","group":"word","origin":"human","row":4226}
+{"id":"cq_augmented_09870","source":"two_col_101175","question":"Which union territory had the least number of university and college teachers in 2015?","answer":"Lakshadweep","group":"word","origin":"augmented","row":9870}
+{"id":"cq_augmented_19561","source":"two_col_101225","question":"Which port in Northern Germany had the highest number of cruise passengers in Atlantic Europe in 2019?","answer":"Hamburg","group":"word","origin":"augmented","row":19561}
+{"id":"cq_augmented_15949","source":"two_col_101348","question":"What was the median weekly earnings of a Latino full-time employee in 2019?","answer":"706","group":"digits","origin":"augmented","row":15949}
+{"id":"cq_augmented_07872","source":"two_col_101437","question":"In what year did the percentage of total U.S. merchandise exports go to NAFTA members Canada and Mexico?","answer":"2002","group":"digits","origin":"augmented","row":7872}
+{"id":"cq_human_04335","source":"two_col_101458","question":"About what amount of quarter does Wholesale sales to retailers?","answer":"3","group":"digits","origin":"human","row":4335}
+{"id":"cq_augmented_20625","source":"two_col_101462","question":"In what year was Nestl considered one of the leading food and beverage companies in Mexico?","answer":"2018","group":"digits","origin":"augmented","row":20625}
+{"id":"cq_augmented_07407","source":"two_col_101523","question":"In what year was a peak in sales of the Nissan Qashqai observed?","answer":"2017","group":"digits","origin":"augmented","row":7407}
+{"id":"cq_augmented_06435","source":"two_col_101557","question":"What was the domestic demand of poly propylene glycol in South Korea in 2019?","answer":"298273","group":"digits","origin":"augmented","row":6435}
+{"id":"cq_augmented_15476","source":"two_col_101683","question":"What was the number of mobile subscribers in Albania in 2014?","answer":"431772","group":"digits","origin":"augmented","row":15476}
+{"id":"cq_augmented_12102","source":"two_col_101703","question":"What was the average annual expenditure on chocolate bars in Canada in 2019?","answer":"88","group":"digits","origin":"augmented","row":12102}
+{"id":"cq_augmented_15515","source":"two_col_101899","question":"When did the population of the Gambia end?","answer":"2018","group":"digits","origin":"augmented","row":15515}
+{"id":"cq_augmented_11104","source":"two_col_101925","question":"What was the youth unemployment rate in Mongolia in 2020?","answer":"16","group":"digits","origin":"augmented","row":11104}
+{"id":"cq_augmented_12901","source":"two_col_101973","question":"Since what year has the rate of living U.S. Americans with a history of cancer risen significantly?","answer":"2004","group":"digits","origin":"augmented","row":12901}
+{"id":"cq_augmented_19422","source":"two_col_102093","question":"What is the projected increase in payroll taxes revenue in 2031?","answer":"1914","group":"digits","origin":"augmented","row":19422}
+{"id":"cq_augmented_16047","source":"two_col_102189","question":"How many head injuries have been reported since the beginning of the \"yellow vests\" movement?","answer":"315","group":"count","origin":"augmented","row":16047}
+{"id":"cq_augmented_20817","source":"two_col_102363","question":"In what year did netizens begin to increase in Indonesia?","answer":"2010","group":"digits","origin":"augmented","row":20817}
+{"id":"cq_human_04394","source":"two_col_102588","question":"Which year the risk index score was lowest?","answer":"2018","group":"digits","origin":"human","row":4394}
+{"id":"cq_augmented_00514","source":"two_col_102652","question":"How many dollars did customers spend on iOS apps on New Year's Day 2021?","answer":"540","group":"count","origin":"augmented","row":514}
+{"id":"cq_human_04432","source":"two_col_103242","question":"How many segments are there?","answer":"4","group":"count","origin":"human","row":4432}
+{"id":"cq_augmented_12125","source":"two_col_103367","question":"Where is the prevalence of heart failure among those aged 40 years and older?","answer":"Canada","group":"word","origin":"augmented","row":12125}
+{"id":"cq_augmented_19425","source":"two_col_103834","question":"How many monobrand stores did the jewelry maison division of Richemont Group operate as of September 30, 2020?","answer":"458","group":"count","origin":"augmented","row":19425}
+{"id":"cq_human_04457","source":"two_col_104036","question":"What is the growth rate of HICP in Dec18?","answer":"1","group":"digits","origin":"human","row":4457}
+{"id":"cq_human_04470","source":"two_col_104252","question":"The line graph starts from what value?","answer":"0","group":"digits","origin":"human","row":4470}
+{"id":"cq_augmented_19852","source":"two_col_104428","question":"What is the projected amount of medical device consumption in Mexico by 2020?","answer":"12268","group":"digits","origin":"augmented","row":19852}
+{"id":"cq_human_04487","source":"two_col_104542","question":"What is the total of shares other than the highest?","answer":"47","group":"digits","origin":"human","row":4487}
+{"id":"cq_augmented_18220","source":"two_col_104550","question":"In what year did energy consumption in the U.S. commercial sector decline?","answer":"2020","group":"digits","origin":"augmented","row":18220}
+{"id":"cq_augmented_09279","source":"two_col_104563","question":"What percentage of CFPs in North America charged a transaction fee based on a percentage commission of funds paid out in 2011?","answer":"60","group":"digits","origin":"augmented","row":9279}
+{"id":"cq_human_04525","source":"two_col_1092","question":"What's the Global revenue share of Gucci in 2020 for North America and Japan?","answer":"29","group":"digits","origin":"human","row":4525}
+{"id":"cq_augmented_08486","source":"two_col_1096","question":"What was Activision Blizzard's net income in the first quarter of 2021?","answer":"619","group":"digits","origin":"augmented","row":8486}
+{"id":"cq_human_04526","source":"two_col_1132","question":"Whose the leading egg producing countries worldwide in 2019 (in number of eggs in billions)?","answer":"China","group":"word","origin":"human","row":4526}
+{"id":"cq_augmented_15666","source":"two_col_1235","question":"What is the most widely used programming language?","answer":"SQL","group":"word","origin":"augmented","row":15666}
+{"id":"cq_human_04606","source":"two_col_1271","question":"In which year the average number of employees working in H&M were minimum?","answer":"2005","group":"digits","origin":"human","row":4606}
+{"id":"cq_augmented_01471","source":"two_col_1298","question":"How much revenue did Snap generate in the first quarter of 2021?","answer":"770","group":"digits","origin":"augmented","row":1471}
+{"id":"cq_augmented_10940","source":"two_col_1417","question":"When did the auto industry begin to recover from low vehicle purchases after the 2008-2009 financial crisis?","answer":"2010","group":"digits","origin":"augmented","row":10940}
+{"id":"cq_augmented_07518","source":"two_col_1444","question":"What was Canada's carbon dioxide emissions from fossil fuel and cement production in 2019?","answer":"577","group":"digits","origin":"augmented","row":7518}
+{"id":"cq_augmented_01261","source":"two_col_1633","question":"What country has the second highest number of native Spanish speakers?","answer":"Colombia","group":"word","origin":"augmented","row":1261}
+{"id":"cq_augmented_13867","source":"two_col_1655","question":"What was the annual income of The Chainsmokers?","answer":"46","group":"digits","origin":"augmented","row":13867}
+{"id":"cq_augmented_05572","source":"two_col_1732","question":"What was the average cost of a standard Cesarean section birth in 2013?","answer":"51125","group":"digits","origin":"augmented","row":5572}
+{"id":"cq_augmented_04906","source":"two_col_1851","question":"In what year did the population of New Zealand reach 5.09 million?","answer":"2020","group":"digits","origin":"augmented","row":4906}
+{"id":"cq_augmented_07373","source":"two_col_1975","question":"What was the top dispensed chemical drug in England in 2020?","answer":"Atorvastatin","group":"word","origin":"augmented","row":7373}
+{"id":"cq_augmented_07840","source":"two_col_20083","question":"What country is the world's largest rare earth producer?","answer":"China","group":"word","origin":"augmented","row":7840}
+{"id":"cq_augmented_12820","source":"two_col_20220","question":"DoorDash's share of the food delivery market is predicted to rise to what percentage by 2022?","answer":"15","group":"digits","origin":"augmented","row":12820}
+{"id":"cq_augmented_04409","source":"two_col_20340","question":"In what year did the average length of outages for nuclear power plants in the United States begin?","answer":"1995","group":"digits","origin":"augmented","row":4409}
+{"id":"cq_human_04859","source":"two_col_20554","question":"WHat is the average of totally agree and somewhat agree?","answer":"60","group":"digits","origin":"human","row":4859}
+{"id":"cq_augmented_20701","source":"two_col_20656","question":"What year was the average inflation rate in North Macedonia?","answer":"1996","group":"digits","origin":"augmented","row":20701}
+{"id":"cq_augmented_09703","source":"two_col_20676","question":"How many centuries did Sachin Tendulkar score in his test match career?","answer":"51","group":"count","origin":"augmented","row":9703}
+{"id":"cq_augmented_09554","source":"two_col_20855","question":"What year did Singapore's budget balance last in relation to GDP?","answer":"2020","group":"digits","origin":"augmented","row":9554}
+{"id":"cq_augmented_15142","source":"two_col_20891","question":"What province is located in the region of Lombardy?","answer":"Bergamo","group":"word","origin":"augmented","row":15142}
+{"id":"cq_augmented_16771","source":"two_col_21092","question":"In what year did the total value of venture capital investments increase?","answer":"2012","group":"digits","origin":"augmented","row":16771}
+{"id":"cq_augmented_00093","source":"two_col_21112","question":"How many shopping malls did El Puerto de Liverpool have in 2020?","answer":"28","group":"count","origin":"augmented","row":93}
+{"id":"cq_augmented_15743","source":"two_col_21156","question":"What year was the forecast installed power generation capacity of natural gas worldwide?","answer":"2018","group":"digits","origin":"augmented","row":15743}
+{"id":"cq_augmented_01705","source":"two_col_21393","question":"What is the estimated global market value of PVC in 2027?","answer":"88","group":"digits","origin":"augmented","row":1705}
+{"id":"cq_augmented_08133","source":"two_col_21423","question":"How much was eBay's classifieds revenue in the second quarter of 2020?","answer":"201","group":"digits","origin":"augmented","row":8133}
+{"id":"cq_augmented_20124","source":"two_col_21526","question":"Which country was ranked second with a 14.6 percent share of Twitter audience?","answer":"Japan","group":"word","origin":"augmented","row":20124}
+{"id":"cq_human_04885","source":"two_col_21570","question":"What is the sum of aircraft deliveries in 2002 and 2003?","answer":"608","group":"digits","origin":"human","row":4885}
+{"id":"cq_augmented_20059","source":"two_col_21581","question":"What is the most popular youtube comedy channel in France?","answer":"Cyprien","group":"word","origin":"augmented","row":20059}
+{"id":"cq_augmented_06473","source":"two_col_21584","question":"What was the total value of farmland and buildings in the U.S. in dollars in 2018?","answer":"2686656","group":"digits","origin":"augmented","row":6473}
+{"id":"cq_human_04891","source":"two_col_21825","question":"What is sum of the percentage other than levi's ?","answer":"13","group":"digits","origin":"human","row":4891}
+{"id":"cq_augmented_04639","source":"two_col_22192","question":"When was the average inflation rate in Honduras?","answer":"1986","group":"digits","origin":"augmented","row":4639}
+{"id":"cq_augmented_14877","source":"two_col_22369","question":"What is the number one men's toiletry brand sold in the UK?","answer":"Gillette","group":"word","origin":"augmented","row":14877}
+{"id":"cq_augmented_07131","source":"two_col_22464","question":"What was the global unit sales of head-mounted displays in 2016?","answer":"5","group":"digits","origin":"augmented","row":7131}
+{"id":"cq_augmented_14787","source":"two_col_22507","question":"What is the name of the Finnish food industry corporation?","answer":"Fazer","group":"word","origin":"augmented","row":14787}
+{"id":"cq_augmented_02087","source":"two_col_2253","question":"Which team leads in Latin America and the Caribbean according to the FIFA ranking of menâ€TMs national soccer teams published in February 2021?","answer":"Brazil","group":"word","origin":"augmented","row":2087}
+{"id":"cq_augmented_12827","source":"two_col_22542","question":"How many people in China had more than 500 million dollars worth in 2019?","answer":"711","group":"count","origin":"augmented","row":12827}
+{"id":"cq_augmented_17983","source":"two_col_23109","question":"What year did the population of Belgium end?","answer":"2020","group":"digits","origin":"augmented","row":17983}
+{"id":"cq_augmented_07602","source":"two_col_23117","question":"In what year did the highest number of road fatalities occur?","answer":"2006","group":"digits","origin":"augmented","row":7602}
+{"id":"cq_human_04967","source":"two_col_23244","question":"what is the difference between 2010 and 2019?","answer":"997","group":"digits","origin":"human","row":4967}
+{"id":"cq_human_04985","source":"two_col_23400","question":"What is the difference between the highest and lowest projected share of the enterprises?","answer":"23","group":"digits","origin":"human","row":4985}
+{"id":"cq_augmented_13646","source":"two_col_23495","question":"How many conceded goals did Schalke 04 have?","answer":"86","group":"count","origin":"augmented","row":13646}
+{"id":"cq_augmented_08652","source":"two_col_23508","question":"When did the plant load factor of combined cycle gas turbine stations in the UK begin to fluctuate?","answer":"2010","group":"digits","origin":"augmented","row":8652}
+{"id":"cq_augmented_03731","source":"two_col_23807","question":"What was IndiaMART's gross merchandise volume in 2015?","answer":"3018","group":"digits","origin":"augmented","row":3731}
+{"id":"cq_augmented_07431","source":"two_col_24016","question":"In what year did Virginia's GDP experience the most growth?","answer":"2005","group":"digits","origin":"augmented","row":7431}
+{"id":"cq_human_05047","source":"two_col_24220","question":"What is the difference between the yes and no respondents?","answer":"32","group":"digits","origin":"human","row":5047}
+{"id":"cq_augmented_00387","source":"two_col_24328","question":"What was the second most popular pay TV technology in Brazil in June 2020?","answer":"Cable","group":"word","origin":"augmented","row":387}
+{"id":"cq_augmented_14296","source":"two_col_24398","question":"In what year was BMW's sales volume the lowest since?","answer":"2014","group":"digits","origin":"augmented","row":14296}
+{"id":"cq_human_05081","source":"two_col_24589","question":"The difference between the Olympic Winter Games revenue of Albertville in 1992 and Nagano in 1998 is how many millions?","answer":"42","group":"count","origin":"human","row":5081}
+{"id":"cq_augmented_04525","source":"two_col_24651","question":"What was the most popular female last name in Poland as of February 2021?","answer":"Nowak","group":"word","origin":"augmented","row":4525}
+{"id":"cq_augmented_00495","source":"two_col_2644","question":"When did the employment in Japan end?","answer":"2020","group":"digits","origin":"augmented","row":495}
+{"id":"cq_augmented_13323","source":"two_col_2667","question":"How many ships did AIDA Cruises and Princess Cruises have worldwide?","answer":"14","group":"count","origin":"augmented","row":13323}
+{"id":"cq_augmented_01665","source":"two_col_2733","question":"In what year was the median age of the Italian population estimated to increase?","answer":"2019","group":"digits","origin":"augmented","row":1665}
+{"id":"cq_augmented_07846","source":"two_col_2754","question":"How many international Twitter users were there in the first quarter of 2019?","answer":"262","group":"count","origin":"augmented","row":7846}
+{"id":"cq_augmented_01524","source":"two_col_2802","question":"What was the average number of months between sentencing and execution in 1990?","answer":"95","group":"digits","origin":"augmented","row":1524}
+{"id":"cq_human_07330","source":"two_col_31","question":"What's the top y-axis label in this chart?","answer":"Instagram","group":"word","origin":"human","row":7330}
+{"id":"cq_augmented_17212","source":"two_col_3104","question":"What year did exports of trade goods and services from the United States begin to change?","answer":"1990","group":"digits","origin":"augmented","row":17212}
+{"id":"cq_augmented_19498","source":"two_col_3215","question":"How much was the estimated value of the damage caused by a flood in China in 1998?","answer":"30","group":"digits","origin":"augmented","row":19498}
+{"id":"cq_augmented_10772","source":"two_col_3227","question":"What year did the national debt of Ethiopia end?","answer":"2020","group":"digits","origin":"augmented","row":10772}
+{"id":"cq_augmented_05455","source":"two_col_3274","question":"Which movie had the most fans on Facebook?","answer":"Titanic","group":"word","origin":"augmented","row":5455}
+{"id":"cq_human_03618","source":"two_col_330","question":"What city had the most cases in Germany by 2021?","answer":"Berlin","group":"word","origin":"human","row":3618}
+{"id":"cq_augmented_16061","source":"two_col_3353","question":"What was ExxonMobil's market value at the end of 2020?","answer":"174505","group":"digits","origin":"augmented","row":16061}
+{"id":"cq_augmented_00210","source":"two_col_3518","question":"In what year did the UK's passenger car production decline the most?","answer":"2009","group":"digits","origin":"augmented","row":210}
+{"id":"cq_augmented_05909","source":"two_col_3769","question":"In what year did India see an exponential rise in local tourist visits?","answer":"2000","group":"digits","origin":"augmented","row":5909}
+{"id":"cq_augmented_04241","source":"two_col_40023","question":"What was Alibaba's net loss in the first quarter of 2021?","answer":"7650","group":"digits","origin":"augmented","row":4241}
+{"id":"cq_augmented_20607","source":"two_col_40130","question":"How many new subscribers did Brasileirinhas get in March of 2020?","answer":"600","group":"count","origin":"augmented","row":20607}
+{"id":"cq_human_05064","source":"two_col_40290","question":"What is the number of fatalities in 2008?","answer":"214","group":"digits","origin":"human","row":5064}
+{"id":"cq_augmented_02673","source":"two_col_40394","question":"In what year did Malaysia make progress in increasing their share of women in ministerial positions?","answer":"2018","group":"digits","origin":"augmented","row":2673}
+{"id":"cq_augmented_13644","source":"two_col_40438","question":"What state had the biggest share of Etsy sellers?","answer":"California","group":"word","origin":"augmented","row":13644}
+{"id":"cq_human_05154","source":"two_col_40473","question":"Which year the value is below 0 ?","answer":"2020","group":"digits","origin":"human","row":5154}
+{"id":"cq_augmented_16481","source":"two_col_40527","question":"In what year did wine exports fluctuate?","answer":"2011","group":"digits","origin":"augmented","row":16481}
+{"id":"cq_augmented_08484","source":"two_col_40566","question":"What was the population of the Denver-Aurora-Lakewood metropolitan area in 2020?","answer":"2964811","group":"digits","origin":"augmented","row":8484}
+{"id":"cq_augmented_16709","source":"two_col_40814","question":"What province ranked second with 749.1 billion cubic meters of natural gas in 2019?","answer":"Alberta","group":"word","origin":"augmented","row":16709}
+{"id":"cq_augmented_17228","source":"two_col_40892","question":"By 2018, the cloud computing infrastructure and platform market is expected to grow to how many U.S. dollars?","answer":"43","group":"count","origin":"augmented","row":17228}
+{"id":"cq_augmented_12060","source":"two_col_40898","question":"In what year did Netmarble's operating revenue reach 2.49 trillion South Korean won?","answer":"2020","group":"digits","origin":"augmented","row":12060}
+{"id":"cq_augmented_00147","source":"two_col_40958","question":"What is the estimated value of the gaming market in Southeast Asia in 2017?","answer":"2216","group":"digits","origin":"augmented","row":147}
+{"id":"cq_augmented_10025","source":"two_col_41119","question":"How much did the trade union density in the hospitality and food service industry fall between 1995 and 2018?","answer":"5","group":"digits","origin":"augmented","row":10025}
+{"id":"cq_augmented_15110","source":"two_col_41123","question":"What was the highest value of venture capital investment per capita in Sweden in 2017?","answer":"136","group":"digits","origin":"augmented","row":15110}
+{"id":"cq_augmented_15712","source":"two_col_4123","question":"When is the highest annual aggregate revenue of the U.S. broadcasting industry in the time frame from 2005 to 2019?","answer":"2019","group":"digits","origin":"augmented","row":15712}
+{"id":"cq_augmented_11384","source":"two_col_41251","question":"What year was the average inflation rate in Kyrgyz Republic?","answer":"1996","group":"digits","origin":"augmented","row":11384}
+{"id":"cq_augmented_09622","source":"two_col_41268","question":"How much money did Hillary for America spend?","answer":"97505073","group":"digits","origin":"augmented","row":9622}
+{"id":"cq_augmented_17242","source":"two_col_41286","question":"When was the last time people had high blood pressure in the UK?","answer":"2006","group":"digits","origin":"augmented","row":17242}
+{"id":"cq_human_05187","source":"two_col_41290","question":"What's the percentage value of people that appreciate the intervention?","answer":"56","group":"digits","origin":"human","row":5187}
+{"id":"cq_augmented_01910","source":"two_col_41539","question":"How much was the largest foreign investment in Poland worth?","answer":"3690","group":"digits","origin":"augmented","row":1910}
+{"id":"cq_augmented_14567","source":"two_col_41664","question":"In what year were 65 percent of home owners asked how they planned their home improvement projects?","answer":"2015","group":"digits","origin":"augmented","row":14567}
+{"id":"cq_human_05207","source":"two_col_41669","question":"What is the average of last 3 years ?","answer":"559","group":"digits","origin":"human","row":5207}
+{"id":"cq_augmented_14274","source":"two_col_41692","question":"What was the Rakuten Group's domestic gross transaction value in the third quarter of 2016?","answer":"2197","group":"digits","origin":"augmented","row":14274}
+{"id":"cq_augmented_13388","source":"two_col_41698","question":"What was the sales volume of margarine in 2019?","answer":"80190","group":"digits","origin":"augmented","row":13388}
+{"id":"cq_augmented_09857","source":"two_col_41798","question":"What is the estimated value of the global e-mail encryption market in dollars in 2020?","answer":"1550","group":"digits","origin":"augmented","row":9857}
+{"id":"cq_augmented_16517","source":"two_col_4193","question":"How many posts did Tumblr have in the previous year?","answer":"160","group":"count","origin":"augmented","row":16517}
+{"id":"cq_augmented_08143","source":"two_col_42007","question":"What was the largest cloud vendor in the EMEA region in 2015?","answer":"IBM","group":"word","origin":"augmented","row":8143}
+{"id":"cq_augmented_13012","source":"two_col_4204","question":"In what year were there no reported drone strikes in Pakistan?","answer":"2019","group":"digits","origin":"augmented","row":13012}
+{"id":"cq_augmented_01480","source":"two_col_42050","question":"How many complaints did Aer Lingus receive per million passengers in the second quarter of 2020?","answer":"16","group":"count","origin":"augmented","row":1480}
+{"id":"cq_augmented_20484","source":"two_col_42096","question":"What was the highest ranked retail store in the UK in July 2013?","answer":"Tesco","group":"word","origin":"augmented","row":20484}
+{"id":"cq_augmented_08030","source":"two_col_42107","question":"What was Australia's GDP per capita in 2020?","answer":"1","group":"digits","origin":"augmented","row":8030}
+{"id":"cq_augmented_06015","source":"two_col_42247","question":"When was the highest number of circuits produced in Malaysia?","answer":"2013","group":"digits","origin":"augmented","row":6015}
+{"id":"cq_augmented_18011","source":"two_col_4231","question":"What was the most dense country in Latin America and the Caribbean in 2018?","answer":"Barbados","group":"word","origin":"augmented","row":18011}
+{"id":"cq_augmented_04573","source":"two_col_42311","question":"What year is the projection for global agricultural production?","answer":"2021","group":"digits","origin":"augmented","row":4573}
+{"id":"cq_augmented_18076","source":"two_col_42313","question":"What was the amount of British pounds spent on alcoholic drinks in 2020?","answer":"25964","group":"digits","origin":"augmented","row":18076}
+{"id":"cq_augmented_10140","source":"two_col_42377","question":"What year was the last time state tax collections were collected?","answer":"2007","group":"digits","origin":"augmented","row":10140}
+{"id":"cq_augmented_13428","source":"two_col_42379","question":"What was West Pharmaceutical Services Inc.'s total enterprise value as of January 31, 2021?","answer":"22587","group":"digits","origin":"augmented","row":13428}
+{"id":"cq_human_05234","source":"two_col_42484","question":"In which year did the wages reach the peak?","answer":"2019","group":"digits","origin":"human","row":5234}
+{"id":"cq_augmented_00274","source":"two_col_42546","question":"Which men's skincare brand had the highest sales growth?","answer":"Bulldog","group":"word","origin":"augmented","row":274}
+{"id":"cq_augmented_19312","source":"two_col_42563","question":"What ethnicity made up 19 percent of Turkey's population in 2016?","answer":"Kurdish","group":"word","origin":"augmented","row":19312}
+{"id":"cq_augmented_04081","source":"two_col_42601","question":"Who emerged as the leading advisor to M&A deals in Denmark in 2016?","answer":"Rothschild","group":"word","origin":"augmented","row":4081}
+{"id":"cq_human_05315","source":"two_col_43165","question":"What is the sum (in %) of the  share of copper mine production of China and Peru in 2019?","answer":"20","group":"digits","origin":"human","row":5315}
+{"id":"cq_augmented_13237","source":"two_col_43201","question":"Which country had the largest GDP per capita in Africa as of 2021?","answer":"Seychelles","group":"word","origin":"augmented","row":13237}
+{"id":"cq_augmented_11723","source":"two_col_43229","question":"What percentage of consumers rated The North Face's footwear as extremely positive?","answer":"71","group":"digits","origin":"augmented","row":11723}
+{"id":"cq_augmented_16838","source":"two_col_43442","question":"What was Fiat Chrysler Automobiles' net profit in 2020?","answer":"24","group":"digits","origin":"augmented","row":16838}
+{"id":"cq_augmented_15239","source":"two_col_43554","question":"What was the average property price in Catalonia as of October 2020?","answer":"2408","group":"digits","origin":"augmented","row":15239}
+{"id":"cq_human_05335","source":"two_col_43578","question":"Russia, the US, and Colombia make up what percentage?","answer":"76","group":"digits","origin":"human","row":5335}
+{"id":"cq_augmented_12539","source":"two_col_43604","question":"When did Mexico's fertility rate drop to 5.6?","answer":"1920","group":"digits","origin":"augmented","row":12539}
+{"id":"cq_augmented_10420","source":"two_col_43796","question":"In what country did 73.19 percent of the population live in urban areas?","answer":"Algeria","group":"word","origin":"augmented","row":10420}
+{"id":"cq_augmented_04115","source":"two_col_4471","question":"Which country has the longest rail network in use?","answer":"Poland","group":"word","origin":"augmented","row":4115}
+{"id":"cq_augmented_12760","source":"two_col_4518","question":"When did the birth rate in Latin America and the Caribbean begin to decline?","answer":"2005","group":"digits","origin":"augmented","row":12760}
+{"id":"cq_augmented_12386","source":"two_col_4535","question":"What is the global expenditure for diabetes treatment expected to grow from 2019 to 2045?","answer":"845","group":"digits","origin":"augmented","row":12386}
+{"id":"cq_human_04751","source":"two_col_4558","question":"What is the change in the ranking of of the Curaçao national football team between the years 2015 and 2016?","answer":"76","group":"digits","origin":"human","row":4751}
+{"id":"cq_augmented_20292","source":"two_col_4723","question":"What is the largest retailer in Mexico City?","answer":"Walmart","group":"word","origin":"augmented","row":20292}
+{"id":"cq_augmented_13659","source":"two_col_4737","question":"What was Yahoo's GAAP revenue in the most recent quarter?","answer":"1327","group":"digits","origin":"augmented","row":13659}
+{"id":"cq_augmented_08579","source":"two_col_4946","question":"Who is the leading hard coal producer worldwide?","answer":"China","group":"word","origin":"augmented","row":8579}
+{"id":"cq_augmented_04068","source":"two_col_4981","question":"How many goals did Michael Zorc and Manfred Burgsm14ller score?","answer":"158","group":"count","origin":"augmented","row":4068}
+{"id":"cq_augmented_17783","source":"two_col_4987","question":"In what year did the global financial crisis hit Spain?","answer":"2007","group":"digits","origin":"augmented","row":17783}
+{"id":"cq_augmented_03576","source":"two_col_5204","question":"What state produced 69.3 million pounds of tart cherries in 2020?","answer":"Michigan","group":"word","origin":"augmented","row":3576}
+{"id":"cq_augmented_15998","source":"two_col_5263","question":"What was the median annual gross salary in the financial services activities sector in 2020?","answer":"42125","group":"digits","origin":"augmented","row":15998}
+{"id":"cq_augmented_18944","source":"two_col_5341","question":"What was the second most congested city in Europe in 2018?","answer":"Bucharest","group":"word","origin":"augmented","row":18944}
+{"id":"cq_human_04792","source":"two_col_5370","question":"Which year has a decline in heterosexual marriages?","answer":"2020","group":"digits","origin":"human","row":4792}
+{"id":"cq_augmented_12210","source":"two_col_560","question":"When did Microsoft's intelligent cloud segment begin to grow?","answer":"2014","group":"digits","origin":"augmented","row":12210}
+{"id":"cq_augmented_17423","source":"two_col_5741","question":"What year was Afghanistan's GDP first measured?","answer":"2006","group":"digits","origin":"augmented","row":17423}
+{"id":"cq_human_04826","source":"two_col_5813","question":"Between Print and Digital media, which has sold the higher number of copies of E.L. James's 'Fifty Shades of Grey' sold in the United States in 2012 (in million)","answer":"Print","group":"word","origin":"human","row":4826}
+{"id":"cq_augmented_11804","source":"two_col_5936","question":"What was the leading free TV channel in Argentina in June 2020?","answer":"Telefe","group":"word","origin":"augmented","row":11804}
+{"id":"cq_augmented_12524","source":"two_col_60005","question":"When did the load factor for electricity generation from waste energy in the UK start to fluctuate?","answer":"2010","group":"digits","origin":"augmented","row":12524}
+{"id":"cq_augmented_03590","source":"two_col_60061","question":"How much did Scientific Games pay for Bally Technologies?","answer":"5100","group":"digits","origin":"augmented","row":3590}
+{"id":"cq_augmented_16925","source":"two_col_60084","question":"By what year was it predicted that 8.5 percent of the Cambodian population would be 65 years and older?","answer":"2040","group":"digits","origin":"augmented","row":16925}
+{"id":"cq_augmented_03846","source":"two_col_60378","question":"What is the longest river in Norway?","answer":"Glomma","group":"word","origin":"augmented","row":3846}
+{"id":"cq_augmented_13304","source":"two_col_60452","question":"What was the expected gross domestic product from the rubber industry in 2019?","answer":"3","group":"digits","origin":"augmented","row":13304}
+{"id":"cq_augmented_06881","source":"two_col_60776","question":"What was the average attendance at away matches for FC Barcelona and Club Atltico de Madrid in the 2019/2020 season?","answer":"23084","group":"digits","origin":"augmented","row":6881}
+{"id":"cq_augmented_12977","source":"two_col_60791","question":"Which limited-service hamburger restaurant ranked fifth in the hamburger segment?","answer":"Fuddruckers","group":"word","origin":"augmented","row":12977}
+{"id":"cq_augmented_19094","source":"two_col_6086","question":"How much did the number of passenger cars involved in fatal crashes increase between 2012 and 2018?","answer":"11","group":"digits","origin":"augmented","row":19094}
+{"id":"cq_augmented_03817","source":"two_col_60866","question":"What year was the average inflation rate in Tajikistan?","answer":"1996","group":"digits","origin":"augmented","row":3817}
+{"id":"cq_human_03639","source":"two_col_60894","question":"How much share do women's accessories and apparel contribute together?","answer":"43","group":"digits","origin":"human","row":3639}
+{"id":"cq_augmented_11176","source":"two_col_60934","question":"What country had a very high EGDI rating?","answer":"Uruguay","group":"word","origin":"augmented","row":11176}
+{"id":"cq_augmented_08575","source":"two_col_61078","question":"Exports to what country were worth nearly 40 million U.S dollars in 2020?","answer":"Poland","group":"word","origin":"augmented","row":8575}
+{"id":"cq_augmented_12543","source":"two_col_61349","question":"How many homicide victims were in Kingston in 2018?","answer":"153","group":"count","origin":"augmented","row":12543}
+{"id":"cq_augmented_05522","source":"two_col_61495","question":"What was the operating income of the Oklahoma City Thunder in the 2019/20 season?","answer":"51","group":"digits","origin":"augmented","row":5522}
+{"id":"cq_augmented_08793","source":"two_col_6163","question":"Which country was not affected by the coronavirus?","answer":"Luxembourg","group":"word","origin":"augmented","row":8793}
+{"id":"cq_human_03663","source":"two_col_61678","question":"For how many months is the number of employees below 5000?","answer":"3","group":"count","origin":"human","row":3663}
+{"id":"cq_augmented_12156","source":"two_col_61687","question":"In what year was Australia's life expectancy just below 35?","answer":"1870","group":"digits","origin":"augmented","row":12156}
+{"id":"cq_augmented_12828","source":"two_col_61754","question":"In what year was a peak in electricity retail sales recorded?","answer":"2018","group":"digits","origin":"augmented","row":12828}
+{"id":"cq_augmented_02045","source":"two_col_61770","question":"How much did the second largest M&A deal cost?","answer":"500","group":"digits","origin":"augmented","row":2045}
+{"id":"cq_augmented_04781","source":"two_col_61914","question":"What was the most popular brand in Germany in 2014?","answer":"BMW","group":"word","origin":"augmented","row":4781}
+{"id":"cq_human_03677","source":"two_col_61940","question":"What's the percentage value of top two options?","answer":"68","group":"digits","origin":"human","row":3677}
+{"id":"cq_augmented_05953","source":"two_col_6198","question":"When did illegal border crossings peak?","answer":"2015","group":"digits","origin":"augmented","row":5953}
+{"id":"cq_augmented_05068","source":"two_col_6200","question":"How many Americans visited France in 2018?","answer":"9","group":"count","origin":"augmented","row":5068}
+{"id":"cq_augmented_06415","source":"two_col_62045","question":"What was Manuel Neuer's market value in February 2021?","answer":"18","group":"digits","origin":"augmented","row":6415}
+{"id":"cq_augmented_12140","source":"two_col_62097","question":"What year did Ethiopia's budget balance last in relation to GDP?","answer":"2020","group":"digits","origin":"augmented","row":12140}
+{"id":"cq_augmented_17274","source":"two_col_62259","question":"In what year did the average age of women with live births increase by 3.9 years?","answer":"1995","group":"digits","origin":"augmented","row":17274}
+{"id":"cq_augmented_10879","source":"two_col_62267","question":"What was the installed base of web cameras in the United States in 2017?","answer":"66","group":"digits","origin":"augmented","row":10879}
+{"id":"cq_augmented_06197","source":"two_col_62335","question":"Between what year was the number of mobile subscriptions per 100 inhabitants in Sudan?","answer":"2000","group":"digits","origin":"augmented","row":6197}
+{"id":"cq_augmented_14493","source":"two_col_62341","question":"When did the number of ATMs per hundred thousand adults increase?","answer":"2010","group":"digits","origin":"augmented","row":14493}
+{"id":"cq_augmented_19448","source":"two_col_62345","question":"What country has the highest maternal mortality rate among developed countries?","answer":"Finland","group":"word","origin":"augmented","row":19448}
+{"id":"cq_human_03728","source":"two_col_62368","question":"What is the median of all the bars?","answer":"19","group":"digits","origin":"human","row":3728}
+{"id":"cq_augmented_04126","source":"two_col_62552","question":"What was the total expenditure on recreational and cultural services in the UK in 2020?","answer":"37930","group":"digits","origin":"augmented","row":4126}
+{"id":"cq_augmented_12815","source":"two_col_62556","question":"Between what year was the number of mobile cellular subscriptions per 100 inhabitants in Azerbaijan?","answer":"2000","group":"digits","origin":"augmented","row":12815}
+{"id":"cq_human_03740","source":"two_col_62810","question":"What's the percentage value of sales shares of Men ESPRIT brand worldwide in fiscal year 2019/2020?","answer":"16","group":"digits","origin":"human","row":3740}
+{"id":"cq_augmented_10959","source":"two_col_62928","question":"What Nordic country had 4.1 million active monthly Facebook users in early 2018?","answer":"Denmark","group":"word","origin":"augmented","row":10959}
+{"id":"cq_augmented_11945","source":"two_col_62987","question":"Which company was the leading vendor in the global IT service market?","answer":"IBM","group":"word","origin":"augmented","row":11945}
+{"id":"cq_augmented_16989","source":"two_col_63077","question":"What country was the most popular European river cruise destination for U.S. travelers?","answer":"Germany","group":"word","origin":"augmented","row":16989}
+{"id":"cq_augmented_19559","source":"two_col_63257","question":"In what year were the largest amount of euro banknotes produced?","answer":"2009","group":"digits","origin":"augmented","row":19559}
+{"id":"cq_augmented_16557","source":"two_col_63290","question":"What was the output of plastic bottle manufacturing in the United States in 2019?","answer":"12010","group":"digits","origin":"augmented","row":16557}
+{"id":"cq_human_04928","source":"two_col_6354","question":"What is the probability that the corona virus is high?","answer":"16","group":"digits","origin":"human","row":4928}
+{"id":"cq_human_03766","source":"two_col_63697","question":"Which year has a negative price index?","answer":"2009","group":"digits","origin":"human","row":3766}
+{"id":"cq_augmented_10488","source":"two_col_63763","question":"What company came in second with 16.4 billion U.S. dollars?","answer":"Baidu","group":"word","origin":"augmented","row":10488}
+{"id":"cq_augmented_20885","source":"two_col_63788","question":"Mediaset was followed by what other company in the Spanish stock market index?","answer":"Repsol","group":"word","origin":"augmented","row":20885}
+{"id":"cq_human_04932","source":"two_col_6385","question":"What is the number of road traffic fatalities in Austria in 2006?","answer":"730","group":"digits","origin":"human","row":4932}
+{"id":"cq_augmented_08331","source":"two_col_685","question":"What is the name of the bottled water seller in India?","answer":"Bisleri","group":"word","origin":"augmented","row":8331}
+{"id":"cq_augmented_03852","source":"two_col_799","question":"How many Grammy nominations did Quincy Jones receive throughout his career?","answer":"80","group":"count","origin":"augmented","row":3852}
+{"id":"cq_human_03830","source":"two_col_80100","question":"How many have said Online?","answer":"1","group":"count","origin":"human","row":3830}
+{"id":"cq_augmented_20847","source":"two_col_80113","question":"What drug showed the highest growth rate among all of Sanofi's best-selling pharmaceutical drugs?","answer":"Dupixent","group":"word","origin":"augmented","row":20847}
+{"id":"cq_augmented_16035","source":"two_col_80154","question":"In what year did the crash of the Russian plane cause a decline in tourist arrivals?","answer":"2016","group":"digits","origin":"augmented","row":16035}
+{"id":"cq_human_03776","source":"two_col_80186","question":"Which year has the downward peak?","answer":"2009","group":"digits","origin":"human","row":3776}
+{"id":"cq_augmented_12319","source":"two_col_80190","question":"When was the highest transport volume achieved in Italy?","answer":"2006","group":"digits","origin":"augmented","row":12319}
+{"id":"cq_augmented_06936","source":"two_col_80219","question":"How many housing units do not use an Energy Star qualified dishwasher?","answer":"15","group":"count","origin":"augmented","row":6936}
+{"id":"cq_augmented_03804","source":"two_col_80306","question":"In what year did the price of ice cream increase to 1.37 British pounds per liter?","answer":"2009","group":"digits","origin":"augmented","row":3804}
+{"id":"cq_augmented_17442","source":"two_col_80311","question":"When is Barbados' budget balance in relation to GDP?","answer":"2020","group":"digits","origin":"augmented","row":17442}
+{"id":"cq_augmented_06526","source":"two_col_80412","question":"How much revenue did the financial software to financial services bring in in August 2014?","answer":"4","group":"digits","origin":"augmented","row":6526}
+{"id":"cq_augmented_20199","source":"two_col_80464","question":"In what year did Luxembourg have one enterprise in the manufacture of cocoa, chocolate and sugar confectionery industry?","answer":"2015","group":"digits","origin":"augmented","row":20199}
+{"id":"cq_augmented_04812","source":"two_col_80479","question":"By what year is Turkey's target for the hospital bed capacity of quality rooms?","answer":"2023","group":"digits","origin":"augmented","row":4812}
+{"id":"cq_augmented_13034","source":"two_col_80639","question":"When was the average inflation rate in Cabo Verde?","answer":"1986","group":"digits","origin":"augmented","row":13034}
+{"id":"cq_augmented_00981","source":"two_col_80648","question":"In what year were 127 thousand metric tons of avocado exported to the United States?","answer":"2020","group":"digits","origin":"augmented","row":981}
+{"id":"cq_human_03842","source":"two_col_80813","question":"What's the percentage market share of Spain in European investment funds in 2018?","answer":"2","group":"digits","origin":"human","row":3842}
+{"id":"cq_augmented_13932","source":"two_col_80825","question":"What religion did about 600,000 Canadian citizens, permanent and non-permanent residents of New Brunswick identify as in 2011?","answer":"Christian","group":"word","origin":"augmented","row":13932}
+{"id":"cq_augmented_18134","source":"two_col_81035","question":"In what year did Mexico's military expenditure remain constant?","answer":"2009","group":"digits","origin":"augmented","row":18134}
+{"id":"cq_human_03861","source":"two_col_81054","question":"What's the sum of responses that expect shorter duration?","answer":"10","group":"digits","origin":"human","row":3861}
+{"id":"cq_human_03873","source":"two_col_81120","question":"How many websites in the charts that have over 120 million views?","answer":"6","group":"count","origin":"human","row":3873}
+{"id":"cq_human_03874","source":"two_col_81121","question":"When did the DuPont value reach the peak?","answer":"2017","group":"digits","origin":"human","row":3874}
+{"id":"cq_human_03887","source":"two_col_81293","question":"How many countries contribute over 4% for the production?","answer":"2","group":"count","origin":"human","row":3887}
+{"id":"cq_augmented_19908","source":"two_col_81510","question":"What was the population of the Italian province of Rome as of January 2021?","answer":"4227588","group":"digits","origin":"augmented","row":19908}
+{"id":"cq_augmented_06995","source":"two_col_81564","question":"In what year did Italy's visitor exports increase from 7 percent to 8 percent?","answer":"2012","group":"digits","origin":"augmented","row":6995}
+{"id":"cq_augmented_06965","source":"two_col_81724","question":"What company sold 77.56 million smartphones in China in 2017?","answer":"Oppo","group":"word","origin":"augmented","row":6965}
+{"id":"cq_augmented_03810","source":"two_col_81913","question":"In what year were there no enterprises mining hard coal in Latvia?","answer":"2014","group":"digits","origin":"augmented","row":3810}
+{"id":"cq_augmented_19896","source":"two_col_81955","question":"In what year did Samsung dramatically increase its lobbying spending in the U.S. market?","answer":"2017","group":"digits","origin":"augmented","row":19896}
+{"id":"cq_augmented_11846","source":"two_col_82194","question":"What year did Logitech first report advertising costs for 2021?","answer":"2016","group":"digits","origin":"augmented","row":11846}
+{"id":"cq_human_03971","source":"two_col_82226","question":"What's the total share of Asian countries?","answer":"59","group":"digits","origin":"human","row":3971}
+{"id":"cq_augmented_16642","source":"two_col_82251","question":"Which country had the largest decrease in deaths from terrorism in 2019?","answer":"Afghanistan","group":"word","origin":"augmented","row":16642}
+{"id":"cq_augmented_14942","source":"two_col_82289","question":"What was the average exchange rate from Indonesian rupiah to Australian dollars in 2020?","answer":"10771","group":"digits","origin":"augmented","row":14942}
+{"id":"cq_human_03974","source":"two_col_82294","question":"Which color does Right wing indicate?","answer":"Blue","group":"color","origin":"human","row":3974}
+{"id":"cq_augmented_13616","source":"two_col_82334","question":"Processing power and Big Data are expected to increase employment in the industry by what percentage?","answer":"5","group":"digits","origin":"augmented","row":13616}
+{"id":"cq_human_03982","source":"two_col_82430","question":"In which year is the number of sexual violence cases lowest?","answer":"2015","group":"digits","origin":"human","row":3982}
+{"id":"cq_augmented_16077","source":"two_col_82510","question":"What was the third largest source of energy consumption in Peru in 2019?","answer":"Hydroelectricity","group":"word","origin":"augmented","row":16077}
+{"id":"cq_augmented_15900","source":"two_col_82643","question":"What was the value of retail sales in Britain in 2020?","answer":"402370","group":"digits","origin":"augmented","row":15900}
+{"id":"cq_augmented_18019","source":"two_col_82681","question":"What year was the national debt of Antigua and Barbuda?","answer":"2016","group":"digits","origin":"augmented","row":18019}
+{"id":"cq_augmented_01712","source":"two_col_82704","question":"What was the second highest rated Swedish thriller series on Netflix in 2020?","answer":"Caliphate","group":"word","origin":"augmented","row":1712}
+{"id":"cq_augmented_12642","source":"two_col_82753","question":"How much money was spent on improving rail network infrastructure in Denmark in 2018?","answer":"1351","group":"digits","origin":"augmented","row":12642}
+{"id":"cq_augmented_00798","source":"two_col_83086","question":"When did Afghanistan's fertility rate drop drastically?","answer":"2020","group":"digits","origin":"augmented","row":798}
+{"id":"cq_augmented_18306","source":"two_col_83130","question":"In 2017, passenger volume reached its peak at what number of passenger-kilometers?","answer":"10639","group":"digits","origin":"augmented","row":18306}
+{"id":"cq_augmented_12476","source":"two_col_83148","question":"How many Qatari Riyal will travel and tourism contribute to GDP by 2028?","answer":"67","group":"count","origin":"augmented","row":12476}
+{"id":"cq_augmented_09216","source":"two_col_83480","question":"What year was Northern Ireland's gross domestic product 48.6 billion pounds?","answer":"2018","group":"digits","origin":"augmented","row":9216}
+{"id":"cq_augmented_10780","source":"two_col_845","question":"How much money did AWS generate in the first quarter of 2021?","answer":"13503","group":"digits","origin":"augmented","row":10780}
+{"id":"cq_augmented_18329","source":"two_col_928","question":"What is the projected revenue of Instagram in 2019?","answer":"14","group":"digits","origin":"augmented","row":18329}

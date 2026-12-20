@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一道题，四次尝试 · VisualProbe</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#183d38;font:15px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1160px;margin:auto;padding:18px 24px 28px}header,nav,.row,footer,.switch{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:9px}
+header{padding-bottom:13px;border-bottom:1px solid #cdd7cf}header b{font-size:19px}small,footer,summary{color:#526660;font-size:13px}
+nav{margin:14px 0}button,select{font:inherit;background:#fff;border:1px solid #c9d6cd;color:inherit;border-radius:8px;padding:6px 10px;cursor:pointer;max-width:100%}
+button:hover{background:#e3ece6}button:disabled{opacity:.4;cursor:default}h1{font-size:clamp(17px,1.8vw,23px);line-height:1.33;margin:6px 0 10px}
+h2{font-size:17px;margin:0}p{margin:5px 0}.top,#cards{display:grid;gap:12px}.top{grid-template-columns:1fr 1.5fr .85fr;align-items:center;background:#fff;border:1px solid #d9e1dc;border-radius:14px;padding:14px;gap:18px}
+figure{margin:0;min-width:0}figcaption{margin-bottom:7px;font-size:13px}figure img,svg{display:block;width:100%;height:183px;object-fit:contain;background:#eff2ee;border-radius:6px;cursor:zoom-in}
+#meta{font:12px/1.4 ui-monospace,monospace;color:#5c6b67}#answer{display:inline-block;background:#dcefe6;border-radius:5px;padding:3px 7px}
+#hint{font-size:14px;margin-top:9px}.sub{margin:16px 0 9px}.switch{font-size:14px;gap:4px}.switch button{padding:4px 9px}
+button[aria-pressed="true"]{background:#174e45;color:white;border-color:#174e45}
+#cards{grid-template-columns:repeat(4,minmax(0,1fr))}article,details{background:white;border:1px solid #d9e1dc;border-radius:12px;padding:12px}
+article.selected{outline:2px solid #276658;outline-offset:-1px}article img{display:block;width:100%;height:clamp(130px,15vw,172px);object-fit:contain;background:#eff2ee;border-radius:6px;margin:8px 0;cursor:zoom-in}
+article button{padding:2px 8px;font-size:13px}article strong{font-size:16px}article .row{gap:1px}article small{display:block;min-height:40px}
+.good{color:#04714e}.bad{color:#a24222}.data{display:grid;grid-template-columns:1fr 1fr;margin-top:8px;border-top:1px solid #e2e8e2;padding-top:7px}
+.data div{font-size:12px;color:#536a64}.data b{display:block;font-size:17px}.data b:not(.good,.bad){color:#243d36}
+summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}details{margin-top:10px}
+footer{margin-top:15px}a{color:inherit}dialog{border:none;border-radius:10px;background:white;max-width:95vw}dialog img{max-height:80vh;width:min(680px,82vw);object-fit:contain}dialog::backdrop{background:#0b1713cc}
+@media(max-width:850px){.top{grid-template-columns:1fr 1fr}.info{grid-column:1/-1;grid-row:1}#cards{grid-template-columns:1fr 1fr}main{padding:14px}article img{height:180px}}
+@media(max-width:520px){body{font-size:14px}.top,#cards{gap:8px}article{padding:9px}article img,figure img,svg{height:135px}article strong,.data b{font-size:14px}article small{font-size:12px}nav .row{width:100%}header b{font-size:17px}article button{padding:2px 5px}}
+</style>
+<main>
+<header><b>同一道题，四次尝试</b><small>VisualProbe　/　Qwen3-VL-4B-Instruct　/　40 题 · 160 条自主轨迹</small></header>
+<nav><select id="filter" aria-label="筛选题组"></select><div class="row"><button id="prev">← 上一题</button><select id="num" aria-label="题号"></select><button id="next">下一题 →</button></div></nav>
+<section class="top">
+<figure><figcaption id="left"></figcaption><svg id="map" role="img" aria-label="预览上的模型框和证据框" preserveAspectRatio="xMidYMid meet"><image id="base" preserveAspectRatio="none"/><rect id="predBox" fill="#33efff15" stroke="#16e8ff" stroke-width="2" vector-effect="non-scaling-stroke"/><rect id="goldBox" fill="none" stroke="#ffbd20" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></figure>
+<div class="info"><div id="meta"></div><h1 id="q"></h1><div class="row"><b id="answer"></b><b id="hits"></b></div><p id="hint"></p></div>
+<figure><figcaption id="right"></figcaption><img id="ref" alt="人工证据框附近的裁剪"></figure>
+</section>
+<div class="row sub"><h2>自主决策 <small>点击“看框”切换左上角的青色模型框，黄色为人工标注</small></h2><div class="switch"><button id="A">A　不扣调用费</button><button id="B">B　每次扣 0.1</button></div></div>
+<section id="cards"></section>
+<p><small id="formula"></small></p>
+<details><summary id="cap"></summary><pre id="raw"></pre></details>
+<footer><span>点图放大。两种上方对照各贪心回答一次，均不参与组内计算。</span><span>仅供非商业研究 · <a href="https://huggingface.co/datasets/Mini-o3/VisualProbe_train">Mini-o3</a> × <a href="https://huggingface.co/datasets/YXNiu/Human-Search-Traces">EviViT</a></span></footer>
+<dialog id="dialog"><img id="big" alt="点击关闭大图"></dialog>
+</main>
+<script>
+const rows=/*DATA*/[], $=id=>document.getElementById(id);
+
+let idx=0, scheme="B";
+const filters=[["全部",g=>true],["有对有错",g=>g.stats.mixed],["全错但奖励不同",g=>g.stats.wrong_spread_B],["全错且奖励相同",g=>g.stats.all_wrong&&!g.stats.spread_B],["自主全错，指定裁剪答对",g=>g.stats.all_wrong&&g.stats.ref],["四次全对",g=>g.stats.all_right]];
+filters.forEach(([label,test],i)=>$("filter").add(new Option(label+" · "+rows.filter(test).length,i)));
+function el(tag,text,cls=""){const e=document.createElement(tag);e.textContent=text;e.className=cls;return e}
+function result(r){return (r.correct?"✓ ":"× ")+(r.pred??(r.reason==="truncated"?"截断":"格式无效"))}
+function box(id,rect){
+ const e=$(id);e.style.display=rect?"":"none";if(!rect)return;
+ const [x,y,X,Y]=rect;
+ for(const [k,v] of Object.entries({x,y,width:X-x,height:Y-y}))e.setAttribute(k,v);
+}
+function enlarge(src){$("big").src=src;$("dialog").showModal()}
+function show(){
+ const g=rows[+$("num").value-1],t=g.task,d=g.draws,s=g.stats,src="views/"+g.n+"-";
+ $("prev").disabled=$("num").selectedIndex===0;
+ $("next").disabled=$("num").selectedIndex===$("num").length-1;
+ $("meta").textContent=t.sample_id+"  /  "+t.width+" × "+t.height;
+ $("q").textContent=t.question;$("answer").textContent="参考答案　"+t.answer;$("hits").textContent="自主答对 "+s.correct+" / 4";
+ $("left").textContent="全图直答　"+result(g.controls.preview);
+ $("right").textContent="指定裁剪　"+result(g.controls.box_ref);
+ $("ref").src=src+"ref.png";$("ref").onclick=()=>enlarge($("ref").src);
+ const [w,h]=d[0].preview_size;
+ $("map").setAttribute("viewBox","0 0 "+w+" "+h);
+ $("base").setAttribute("href",src+"preview.png");$("base").setAttribute("width",w);$("base").setAttribute("height",h);
+ $("map").onclick=()=>enlarge(src+"preview.png");
+ const scale=r=>r?.map((v,i)=>v*(i%2?h/t.height:w/t.width));
+ box("goldBox",scale(t.bbox));box("predBox",scale(d[idx].call?.rect));
+ for(const k of ["A","B"])$(k).setAttribute("aria-pressed",String(scheme===k));
+ const values=d.map(r=>r[scheme]),mu=values.reduce((a,b)=>a+b,0)/4;
+ const sd=Math.sqrt(values.reduce((a,b)=>a+(b-mu)**2,0)/3);
+ $("hint").textContent=s.mixed?"同题有对有错。对照四次裁剪，看看正确答案是否来自更好的位置。":s.all_right?"四次全对，奖励相同。模型这次没有可比较的优劣。":s.wrong_spread_B?"四次全错。有效但错误的答案可能得到正优势，学习信号来自格式或截断。":"四次全错且奖励相同。即使框的位置有变化，组内优势依然为零。";
+ $("cards").replaceChildren();
+ d.forEach((r,i)=>{
+  const a=el("article","",i===idx?"selected":""),head=el("div","","row"),button=el("button",r.call?"看框":"详情");
+  button.onclick=()=>{idx=i;show()};button.setAttribute("aria-pressed",String(idx===i));head.append(el("b","第 "+(i+1)+" 次"),button);
+  const img=el("img","");img.src=src+(r.call?i+1:"preview")+".png";img.alt=r.call?"工具返回图":"未调用工具";img.onclick=()=>enlarge(img.src);
+  const note=r.call?"覆盖 "+(100*r.call.coverage).toFixed(1)+"%　·　"+r.call.args.bbox_2d.join(", "):"未调用工具，显示预览";
+  const valuesRow=el("div","","data"),adv=(r[scheme]-mu)/(sd+1e-4);
+  for(const [label,v] of [["奖励 "+scheme,r[scheme]],["组内优势",adv]]){
+   const item=el("div",label);item.append(el("b",(v>0?"+":"")+v.toFixed(2),v>0?"good":v<0?"bad":""));valuesRow.append(item);
+  }
+  a.append(head,img,el("strong",result(r),r.correct?"good":"bad"),el("small",note),valuesRow);$("cards").append(a);
+ });
+ $("formula").textContent="本组均值 "+mu.toFixed(4)+"　·　样本标准差 "+sd.toFixed(4)+"　·　优势 = (奖励 − 均值) / (标准差 + 0.0001)。无效输出统一得 −0.25。";
+ $("cap").textContent="第 "+(idx+1)+" 次尝试的原始输出与 token 数";
+ $("raw").textContent=d[idx].turns.map((u,i)=>"第 "+(i+1)+" 轮　输入 "+u.input_tokens+"　生成 "+u.generated+"\n"+u.text).join("\n\n");
+}
+function filter(n){
+ $("num").replaceChildren();for(const g of rows.filter(filters[+$("filter").value][1]))$("num").add(new Option("第 "+g.n+" 题",g.n));
+ if(n)$("num").value=n;idx=0;show()
+}
+$("dialog").onclick=()=>$("dialog").close();
+$("filter").onchange=()=>filter();$("num").onchange=()=>{idx=0;show()};
+$("prev").onclick=()=>{$("num").selectedIndex--;idx=0;show()};
+$("next").onclick=()=>{$("num").selectedIndex++;idx=0;show()};
+for(const k of ["A","B"])$(k).onclick=()=>{scheme=k;show()};
+const start=Number(location.hash.slice(1));filter(rows.some(g=>g.n===start)?start:3);
+</script></html>

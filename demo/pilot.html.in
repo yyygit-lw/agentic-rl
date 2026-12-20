@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>基座实测 · 逐题回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f4;color:#162b25;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:950px;padding:24px;margin:auto}header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{border-bottom:1px solid #c9d7cf;padding-bottom:12px}small,footer{font-size:13px;color:#52665e}nav{margin:20px 0 12px}
+h1{font-size:clamp(20px,3vw,26px);margin:12px 0}button,select{font:inherit;padding:7px 12px;border-radius:9px;background:white;border:1px solid #ccd7d0;cursor:pointer;color:inherit}
+button:hover,select:hover{background:#edf6f1}button:disabled{opacity:.4;cursor:default}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px}article{background:white;border:1px solid #dce3dd;border-radius:14px;padding:14px}
+figure{position:relative;margin:12px auto 0;max-width:384px;aspect-ratio:1;overflow:hidden;border-radius:9px}
+img,canvas,#empty{width:100%;height:100%;display:block}#empty{background:#f3f6f2;display:grid;place-items:center;color:#567160}
+[hidden]{display:none!important}#box{position:absolute;width:33.3333%;height:33.3333%;border:3px solid #0d785a;border-radius:10px}
+#box.miss{border-color:#cd571a}#feedback{background:#e1eee5;border-radius:8px;padding:12px 14px;margin:14px 0;font-weight:500}
+#feedback.miss{background:#faeadc;color:#793511}code,pre{font:14px/1.6 ui-monospace,monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}
+details{background:white;border-radius:9px;padding:10px 14px}summary{cursor:pointer}
+footer{margin:14px 0}#number{min-width:100px}
+@media(max-width:640px){main{padding:12px}section{grid-template-columns:1fr}article{padding:10px}article:has(#empty:not([hidden])){display:none}nav{margin-top:10px}select{max-width:100%}}
+</style>
+<main>
+<header><b>基座实测　/　逐题回放</b><small>Qwen3-VL-4B-Instruct　·　80 道合成题　·　未训练</small></header>
+<nav><select id="filter" aria-label="选择案例类型"></select>
+<div class="row"><button id="prev">← 上题</button><select id="number" aria-label="选择题号"></select><button id="next">下题 →</button></div></nav>
+<div class="row"><select id="mode" aria-label="选择实验条件"><option value="free">自主决策 · 74/80</option><option value="preview">仅预览 · 70/80</option><option value="oracle">强制正确格 · 79/80</option><option value="wrong">强制错误格 · 3/80</option><option value="cost">补充成本提示 · 76/80</option></select><small id="context"></small></div>
+<h1 id="q"></h1>
+<section>
+<article><div class="row"><b>预览图</b><small id="choice"></small></div><figure><img id="pic" alt="题目预览"><div id="box"></div></figure></article>
+<article><div class="row"><b>工具返回</b><small id="who"></small></div><figure><canvas id="crop" width="384" height="384"></canvas><div id="empty">该次回答只看了预览。</div></figure></article>
+</section>
+<div id="feedback"></div>
+<details open><summary>模型原始输出</summary><pre id="raw"></pre></details>
+<footer><span>筛选按默认自主模式与只看预览的同题对比。选框是回放标注，模型看不到。</span><span id="latency"></span></footer>
+</main>
+<script>
+const rows=/*DATA*/[], $=id=>document.getElementById(id);
+const groups=[['全部题目',()=>true],['放大救回',t=>!t.preview.correct&&t.free.correct],['放大后改错',t=>t.preview.correct&&!t.free.correct],['选错格',t=>!t.free.hit],['选对仍读错',t=>t.free.hit&&!t.free.correct],['成本提示后直答',t=>!t.cost.calls]];
+let list,seq=0;
+groups.forEach(([name,f],i)=>$('filter').add(new Option(name+' · '+rows.filter(f).length+' 题',i)));
+function filter(){
+ list=rows.filter(groups[+$('filter').value][1]);$('number').replaceChildren();
+ list.forEach(t=>$('number').add(new Option('第 '+t.n+' 题',t.n)));show();
+}
+async function show(){
+ const s=++seq,t=rows[$('number').value-1],k=$('mode').value,r=t[k],box=$('box');
+ $('prev').disabled=$('number').selectedIndex===0;$('next').disabled=$('number').selectedIndex===list.length-1;
+ $('q').textContent=t.question;$('context').textContent=(t.difficulty==='hard'?'小字':'大字')+'　·　目标格 ('+t.target_cell.join(', ')+')　·　正确答案 '+t.answer;
+ $('pic').src=t.thumbnail;box.hidden=!r.cell;$('empty').hidden=!!r.cell;$('crop').hidden=true;
+ $('choice').textContent=r.cell?'zoom('+r.cell.join(', ')+')':'直接作答';
+ $('who').textContent=!r.cell?'未调用':['oracle','wrong'].includes(k)?'由实验指定':'由模型选择';
+ $('feedback').className=r.correct?'':'miss';
+ $('feedback').textContent=(r.valid?(r.correct?'答对':'答错')+'　'+r.prediction:'无效 · 重复调用')+'　｜　'+(r.cell?(r.hit?'选中目标':'选错格')+'。':'')+'仅预览答 '+t.preview.prediction+'，自主模式答 '+t.free.prediction+'。';
+ $('raw').textContent=r.turns.map((x,i)=>'生成 '+(i+1)+'　'+x.raw).join('\n\n');
+ $('latency').textContent=r.latency_ms+' ms · '+r.turns.map(x=>x.visual_tokens).join(' + ')+' 视觉 token';
+ if(!r.cell)return;
+ const [y,x]=r.cell.map(v=>v-1);
+ box.className=r.hit?'':'miss';box.style.left=x*100/3+'%';box.style.top=y*100/3+'%';
+ const im=new Image();im.src=t.original;await im.decode();if(seq!==s)return;
+ $('crop').getContext('2d').drawImage(im,x*384,y*384,384,384,0,0,384,384);$('crop').hidden=false;
+}
+$('filter').onchange=filter;$('mode').onchange=$('number').onchange=show;
+$('prev').onclick=()=>{$('number').selectedIndex--;show()};$('next').onclick=()=>{$('number').selectedIndex++;show()};
+filter();$('number').value='15';show();
+</script></html>

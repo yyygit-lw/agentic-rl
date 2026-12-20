@@ -1,0 +1,93 @@
+{
+  "archive_sha256": "1bf310e5a51101681495c4a24f4f29d22c4f70b52df24e2e4feb0d79cae3c160",
+  "exclusion_groups": {
+    "chart1-test": 240,
+    "chart1-train": 400,
+    "chart1-val": 96,
+    "official-test": 1509,
+    "official-val": 1056
+  },
+  "filters": {
+    "bar_charts": 12038,
+    "blocked_or_duplicate": 84,
+    "candidate_names": 13675,
+    "kept": 4290
+  },
+  "overall": {
+    "calls": {
+      "0": 2174,
+      "1": 3113,
+      "2": 11897
+    },
+    "charts": 4290,
+    "episodes": 17184,
+    "operations": {
+      "count": 2174,
+      "difference": 7041,
+      "read": 926,
+      "sum": 7043
+    },
+    "zooms": 26907
+  },
+  "revision": "af8b6f5c08c95085271561c2a3f9d15f2b5a9031",
+  "seed": 20261218,
+  "sha256": {
+    "dev": "3746dd3c886b9a69e7c8bca2efe4d29bee4825bef6dae3cedb33fbea8f411947",
+    "evidence": "b26d65b665e0d34eefe6b753f2ba857bdda851eab2834e41d4c34222345aca39",
+    "excluded": "60333d5cbee55de7194c52d97242c72dd18e5c353c4ca000ed79c1a139e7c351",
+    "sources": "986f1bc1a4ac36392ef7c0537f3e20c16d7edb3984c0ba8aa422bd3a7148d20b",
+    "test": "3b746078ffc4e749cd9bb28d78065e87aef87d95ebaac845ff4888c60ee41cee",
+    "train": "e2464bc5d8228f5584a4a285a9f4c9725f1b24be0313005960dd78947360c76c"
+  },
+  "splits": {
+    "dev": {
+      "calls": {
+        "0": 125,
+        "1": 156,
+        "2": 607
+      },
+      "charts": 214,
+      "episodes": 888,
+      "operations": {
+        "count": 125,
+        "difference": 348,
+        "read": 45,
+        "sum": 370
+      },
+      "zooms": 1370
+    },
+    "test": {
+      "calls": {
+        "0": 100,
+        "1": 156,
+        "2": 595
+      },
+      "charts": 214,
+      "episodes": 851,
+      "operations": {
+        "count": 100,
+        "difference": 371,
+        "read": 34,
+        "sum": 346
+      },
+      "zooms": 1346
+    },
+    "train": {
+      "calls": {
+        "0": 1949,
+        "1": 2801,
+        "2": 10695
+      },
+      "charts": 3862,
+      "episodes": 15445,
+      "operations": {
+        "count": 1949,
+        "difference": 6322,
+        "read": 847,
+        "sum": 6327
+      },
+      "zooms": 24191
+    }
+  },
+  "views": 28935
+}

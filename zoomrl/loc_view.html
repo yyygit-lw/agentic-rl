@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>找准年份了吗？ · Qwen3-VL 首次放大回放</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182b30;--muted:#516769;--left:#215ab5;--right:#ab3b18;--target:#087c51;--rule:#d2dcda}
+body{margin:0;font:15px/1.6 ui-sans-serif,system-ui,"PingFang SC",sans-serif;color:var(--ink);background:#f6f7f3}
+main{max-width:1240px;padding:28px clamp(14px,3.4vw,42px);margin:auto}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,3.1vw,36px);line-height:1.35;letter-spacing:-.025em;margin-bottom:6px}
+h2{font-size:21px;line-height:1.4}header{margin-bottom:18px}
+.kicker{font-size:12px;letter-spacing:.13em;font-weight:700;color:var(--target);text-transform:uppercase;margin-bottom:7px}
+p,small,footer,summary{color:var(--muted)}small,footer{font-size:13px}
+nav,.line,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav{border-top:1px solid var(--rule);padding:14px 0 8px}nav label{display:flex;gap:7px;align-items:center;font-weight:650}
+select,button{height:36px;max-width:100%;border:1px solid #b6c7c5;background:white;color:inherit;border-radius:6px;font:inherit;padding:4px 10px;cursor:pointer}
+button:hover{background:#eef3f4}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #968437;outline-offset:2px}
+.left{color:var(--left)}.right{color:var(--right)}.target{color:var(--target)}
+#stat{margin-bottom:14px;font-variant-numeric:tabular-nums}
+.line{justify-content:space-between;margin-bottom:12px}
+#count{font-variant-numeric:tabular-nums}
+.layout{display:grid;gap:16px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}
+.box{border:1px solid var(--rule);border-radius:10px;background:white;padding:16px}
+#canvas{margin:6px 0 10px;width:100%;height:auto;max-height:460px;display:block}
+.stack{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.stack article{min-width:0;padding:12px;border-top:3px solid currentColor}
+.model{font-size:14px;font-weight:700}.answer{font-weight:700;font-size:22px;color:var(--ink);overflow-wrap:anywhere}
+.tile{display:block;width:100%;height:auto;max-height:212px;object-fit:contain;margin:10px auto;border:1px solid #edf1ee}
+.break{overflow-wrap:anywhere}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px;font-size:14px;margin:6px 0}
+dt{color:var(--muted)}dd{color:var(--ink);margin:0;text-align:right;font-weight:550;font-variant-numeric:tabular-nums}
+summary{cursor:pointer;font-size:14px}details{margin-top:8px;font-size:13px}
+hr{border:0;border-top:1px solid var(--rule)}#preview{width:auto;height:auto;max-width:100%}
+footer{margin-top:16px;padding-top:12px;border-top:1px solid var(--rule)}
+#legend{font-size:13px}#legend label{white-space:nowrap}
+@media(max-width:920px){.layout{grid-template-columns:1fr}.tile{max-height:245px}#canvas{max-height:370px}}
+@media(max-width:560px){main{padding:16px 10px}body{font-size:14px}h2{font-size:18px}.box,.stack article{padding:10px}.stack{gap:6px}.answer{font-size:18px}dl{font-size:12px;display:block}dd{text-align:left}.line{gap:5px}button,select{font-size:13px;padding:3px 7px}nav{gap:7px}.model{min-height:43px}}
+@media(max-width:560px){.kicker{font-size:11px;letter-spacing:.04em}nav label{min-width:100%;justify-content:space-between}nav select{width:74%}#stat{text-wrap:balance}.model{min-height:0}}
+</style>
+<main>
+<header>
+<div class="kicker">Qwen3-VL-4B &nbsp; / &nbsp; ChartQA &nbsp; / &nbsp; 273 道年份验证题</div>
+<h1>找准年份了吗？</h1>
+<p>比较同一张图上两个模型的第一次放大。绿色标出目标年份，蓝色和橙色标出实际裁剪范围。实线短划标记各自的中心。</p>
+</header>
+<nav>
+<label class="left">原模型 <select id="old"></select></label>
+<label class="right">对比模型 <select id="next"></select></label>
+<label>位置 <select id="part"><option value="all">全部年份</option><option value="inner">中间年份</option><option value="outer">首尾年份</option></select></label>
+</nav>
+<p id="stat" aria-live="polite"></p>
+<div class="line">
+<label>查看 <select id="filter"></select></label>
+<div class="bar"><button id="prev" aria-label="上一题">← 上一题</button><span id="count"></span><button id="forward" aria-label="下一题">下一题 →</button></div>
+</div>
+<div id="record">
+<div class="line"><h2 id="question"></h2><strong class="target" id="gt"></strong></div>
+<div class="layout">
+<section class="box">
+<div id="legend" class="bar">
+<label class="target"><input type="checkbox" id="showG" checked>目标年份</label>
+<label class="left"><input type="checkbox" id="showL" checked>原模型 · 实线</label>
+<label class="right"><input type="checkbox" id="showR" checked>对比模型 · 虚线</label>
+</div>
+<svg id="canvas" xmlns="http://www.w3.org/2000/svg" aria-label="原图与首次放大框" role="img"></svg>
+<small id="id"></small>　<small><a id="link" href="#">本题链接</a></small>
+<details><summary>查看模型在调用前收到的预览图</summary><img id="preview" alt="输入模型的低分辨率预览"></details>
+</section>
+<div class="stack"><article class="box left" id="panelL"></article><article class="box right" id="panelR"></article></div>
+</div>
+</div>
+<footer>
+<p>精准定位要求首框完整包含目标文字，且沿类别轴的中心唯一最接近该年份。偏移按最近邻年份间距折算，数值越小越好。图中工具返回的图片不含标注，页面上的彩色框只用于复盘。</p>
+<p>上方汇总随年份位置变化，案例筛选只改变下方题目。答对变化按同题逐个统计。A、B、C 共用训练题与 SFT 起点，历史 V2 的训练题和步数不同。<span id="dpoNote"></span>可用键盘左右键翻页。</p>
+</footer>
+</main>
+<script id="payload" type="application/json">__RECORDS__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), {names,cases}=JSON.parse($('payload').textContent);
+const filters=[
+ ['all','全部题目',()=>true],
+ ['bothup','定位和答案都改善',(a,b)=>!a.hit&&b.hit&&!a.correct&&b.correct],
+ ['bothdown','定位和答案都退步',(a,b)=>a.hit&&!b.hit&&a.correct&&!b.correct],
+ ['win','答错变答对',(a,b)=>!a.correct&&b.correct],
+ ['loss','答对变答错',(a,b)=>a.correct&&!b.correct],
+ ['hit','首次定位改善',(a,b)=>!a.hit&&b.hit],
+ ['miss','首次定位退步',(a,b)=>a.hit&&!b.hit],
+ ['same','定位改变，答题对错不变',(a,b)=>a.hit!==b.hit&&a.correct===b.correct],
+ ['off','对比模型完整覆盖但偏离目标',(_,b)=>b.full&&!b.hit],
+ ['wrong','对比模型精准定位但答错',(_,b)=>b.hit&&!b.correct],
+ ['neither','两个模型都答错',(a,b)=>!a.correct&&!b.correct]
+];
+let old='A' in names?'A':Object.keys(names)[0], next='C' in names?'C':Object.keys(names).at(-1), pos=0, items=[];
+if('DPO' in names){
+ old='sft';next='DPO';
+ $('dpoNote').textContent='动作级 DPO 从 SFT 出发，只用 311 对首框偏好训练。';
+}
+for(const s of ['old','next']){
+ for(const [id,label] of Object.entries(names)) $(s).add(new Option(label,id));
+ $(s).value=s==='old'?old:next;
+ $(s).onchange=()=>{
+  if($('old').value===$('next').value){
+    if(s==='old') $('next').value=old; else $('old').value=next;
+  }
+  old=$('old').value;next=$('next').value;refresh();
+ };
+}
+function refresh(){
+ const part=$('part').value, selected=$('filter').value;
+ const rows=cases.filter(c=>part==='all'||c.geo.edge===(part==='outer'));
+ const subset=fn=>rows.filter(c=>fn(c.models[old],c.models[next]));
+ const n=(key,met)=>rows.filter(c=>c.models[key][met]).length;
+ $('stat').textContent='共 '+rows.length+' 题　答对 '+n(old,'correct')+' → '+n(next,'correct')+
+  '（改善 '+subset(filters[3][2]).length+'，退步 '+subset(filters[4][2]).length+'）　精准定位 '+n(old,'hit')+' → '+n(next,'hit');
+ $('filter').replaceChildren();
+ const buckets={};
+ for(const [key,text,fn] of filters){
+  buckets[key]=subset(fn);
+  const opt=new Option(text+' · '+buckets[key].length,key);
+  opt.disabled=!buckets[key].length;$('filter').add(opt);
+ }
+ $('filter').value=buckets[selected]?.length?selected:'all';
+ items=buckets[$('filter').value];pos=0;draw();
+}
+function svg(tag,attrs){
+ const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+ for(const [k,v] of Object.entries(attrs)) el.setAttribute(k,v);
+ $('canvas').append(el);
+}
+function mark(rect,color,dash,axis){
+ const [x,y,X,Y]=rect, w=X-x,h=Y-y,s='non-scaling-stroke';
+ svg('rect',{x,y,width:w,height:h,stroke:color,'stroke-width':2.4,fill:color,'fill-opacity':.055,
+ 'stroke-dasharray':dash,'vector-effect':s});
+ if(axis==null)return;
+ const a=axis===0;
+ svg('line',{x1:a?x+w/2:x,x2:a?x+w/2:X,y1:a?y:y+h/2,y2:a?Y:y+h/2,stroke:color,'stroke-width':1.4,'vector-effect':s});
+}
+function element(tag,text,cls){
+ const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;return el;
+}
+const url=data=>'data:image/png;base64,'+data;
+function render(id,key,c){
+ const r=c.models[key], host=$(id);
+ host.replaceChildren(element('div',names[key],'model'),element('div',(r.pred??'无有效输出')+(r.correct?' ✓':' ×'),'answer'));
+ if(r.calls.length){
+  const image=element('img','','tile');image.src=url(c.tiles[r.calls[0].key]);image.alt='首次放大的实际返回图';host.append(image);
+ }else host.append(element('p','没有执行放大'));
+ const dl=element('dl','');
+ for(const [label,value] of [['精准定位',r.hit?'命中':'未命中'],['完整覆盖',r.full?'是':'否'],
+ ['中心偏移',r.offset==null?'—':(r.offset/c.geo.spacing).toFixed(2)+' 个间距'],
+ ['裁剪面积',(100*r.area).toFixed(1)+'%'],['调用次数',r.calls.length]]){
+  dl.append(element('dt',label),element('dd',value));
+ }
+ host.append(dl);
+ if(!r.calls.length)return;
+ const details=element('details','');
+ details.append(element('summary','查看工具参数'));
+ r.calls.forEach((call,i)=>{
+  details.append(element('hr',''),element('b','第 '+(i+1)+' 次放大'),
+    element('p','归一化坐标 ['+call.box.join(', ')+']','break'),element('p','原图像素 ['+call.rect.join(', ')+']','break'));
+  if(i){const img=element('img','','tile');img.src=url(c.tiles[call.key]);img.alt='后续回图';details.append(img)}
+ });
+ host.append(details);
+}
+function graph(){
+ const c=items[pos], g=c.geo;
+ $('canvas').replaceChildren();$('canvas').setAttribute('viewBox','0 0 '+g.size.join(' '));
+ svg('image',{x:0,y:0,width:g.size[0],height:g.size[1],href:url(c.chart)});
+ for (const [key,toggle,color,dash] of [[old,'showL','#215ab5','none'],[next,'showR','#b63a12','7 4']]){
+  const call=c.models[key].calls[0];if($(toggle).checked&&call)mark(call.rect,color,dash,g.axis);
+ }
+ if($('showG').checked)mark(g.target,'#087c51','none',null);
+}
+function draw(){
+ const c=items[pos];
+ $('count').textContent=(pos+1)+' / '+items.length;
+ $('prev').disabled=$('forward').disabled=items.length<2;
+ $('question').textContent=c.question;
+ $('id').textContent=c.id+'　·　'+(c.geo.edge?'首尾年份':'中间年份');
+ $('link').href='#'+c.id+'/'+old+'/'+next;
+ $('gt').textContent='正确答案　'+c.answer;
+ $('preview').src=url(c.preview);
+ graph();render('panelL',old,c);render('panelR',next,c);
+}
+function move(offset){pos=(pos+offset+items.length)%items.length;draw()}
+for(const key of ['showL','showR','showG'])$(key).onchange=graph;
+$('part').onchange=$('filter').onchange=refresh;
+$('prev').onclick=()=>move(-1);$('forward').onclick=()=>move(1);
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1);
+});
+function openCase(){
+ const [id,a,b]=location.hash.slice(1).split('/');
+ if(a!==b && Object.hasOwn(names,a) && Object.hasOwn(names,b)){
+   old=a;next=b;$('old').value=a;$('next').value=b;
+ }
+ $('part').value='all';$('filter').value='all';refresh();
+ const ix=items.findIndex(c=>c.id===id);
+ if(ix>=0){pos=ix;draw()}
+}
+window.addEventListener('hashchange',openCase);
+openCase();
+</script>
+</html>
